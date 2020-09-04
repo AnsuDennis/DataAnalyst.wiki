@@ -241,13 +241,52 @@ Variance and Covariance are two mathematical terms which are used frequently in 
 Statistical Analysis System(SAS) provided by SAS Institute itself is the most popular Data Analytics tool in the market. In simple words, SAS can process complex data and generate meaningful insights that would help organizations make better decisions or predict possible outcomes in the near future. So, this lets you mine, alter, manage and retrieve data from different sources and analyze it.
 
 Interleaving in SAS
+
 Interleaving in SAS means combining individual sorted SAS data sets into one sorted data set. You can interleave data sets using a SET statement along with a BY statement.In the example that you can see below, the data sets are sorted by the variable Age.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SAS/InterleavingSAS.JPG)
+We can sort and then join the data sets on Age by writing the following query:
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SAS/SASQuery1.JPG)
+
+syntax style of writing code in SAS
+
+The basic syntax style of writing code in SAS is as follows:
+
+1. Write the DATA statement which will basically name the dataset.
+1. Write the INPUT statement to name the variables in the data set.
+1. All the statements should end with a semi-colon.
+1. There should be a proper space between word and a statement.
+
+difference between the Do Index, Do While and the Do Until loop
+
+Do loop is used to execute a block of code repeatedly, based on a condition. You can refer to the image below to see the workflow of the Do loop.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SAS/DoLoop.JPG)
+* Do Index loop: We use an index variable as a start and stop value for **Do Index loop**. The SAS statements get executed repeatedly till the index variable reaches its final value.
+* Do While Loop: The **Do While** loop uses a WHILE condition. This Loop executes the block of code when the condition is true and keeps executing it, till the condition becomes false. Once the condition becomes false, the loop is terminated.
+* Do Until Loop: The Do Until loop uses an **Until **condition. This Loop executes the block of code when the condition is false and keeps executing it, till the condition becomes true. Once the condition becomes true, the loop is terminated.
+If you have to explain with respect to the code, then let us say we want to calculate the SUM and the number of variables.
+
+For the loops you can write the code as follows:
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SAS/DoIndex.JPG)
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SAS/DoWhile.JPG)
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SAS/DoUntil.JPG)
+
+ANYDIGIT function in SAS
+
+The ANYDIGIT function is used to search for a character string. After the string is found it will simply return the desired string.
+
+Difference between VAR X1 – X3 and VAR X1 — X3
+
+When you specify sing dash between the variables, then that specifies consecutively numbered variables. Similarly, if you specify the Double Dash between the variables, then that would specify all the variables available within the dataset.
+
+**For Example:**
+
+Consider the following data set:
+Data Set: ID NAME X1 X2 Y1 X3
+
+Then, X1 – X3 would return X1 X2 X3
+
+and X1 — X3 would return  X1 X2 Y1 X3
+
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SAS/newDataset.JPG)
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SAS/Sumvs+1.JPG)
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SAS/Sumvs+2.JPG)
