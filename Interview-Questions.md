@@ -141,15 +141,107 @@ What steps can you take to handle slow Excel workbooks
 * Try to avoid using entire rows or columns in references.
 * Convert all the unused formulas to values.
 
+Multiple sorting
 
+Multiple sorting refers to the sorting of a column and then sorting the other column by keeping the first column intact. In Excel, you can definitely sort multiple columns at a one time.
+
+To do multiple sorting, you need to use the **Sort Dialog Box**. Now, to get this, you can select the data that you want to sort and then click on the **Data Tab**. After that, click on the **Sort icon**.
+
+In this Dialog box, you can specify the details for one column, and then sort to another column, by clicking on the **Add Level** button.
 
 # Data Analyst Interview Questions: Statistics
+
+Statistics is a branch of mathematics dealing with data collection and organization, analysis, interpretation, and presentation. Statistics can be divided into two categories: Differential and Inferential Statistics.
+
+Normal Distribution
+
+Normal Distribution is one of the most important and widely used distributions in statistics. Commonly known as the Bell Curve or Gaussian curve, normal distributions, measure how much values can differ in their means and in their standard deviations. Refer to the below image.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/NormalDist.JPG)
+As you can see in the above image, data is usually distributed around a central value without any bias to the left or right side. Also, the random variables are distributed in the form of a symmetrical bell-shaped curve.
+
+A/B Testing
+
+A/B testing is the statistical hypothesis testing for a randomized experiment with two variables A and B. Also known as the split testing, it is an analytical method that estimates population parameters based on sample statistics. This test compares two web pages by showing two variants A and B, to a similar number of visitors, and the variant which gives better conversion rate wins.
+
+The goal of A/B Testing is to identify if there are any changes to the web page. For example, if you have a banner ad on which you have spent an ample amount of money. Then, you can find out the return of investment i.e. the click rate through the banner ad.  
+
+statistical power of sensitivity
+
+The statistical power of sensitivity is used to validate the accuracy of a classifier. This classifier can be either Logistic Regression, Support Vector Machine, Random Forest etc.
+
+If I have to define sensitivity, then sensitivity is nothing but the ratio of Predicted True Events to Total Events. Now, True Events are the events which were true and the model also predicts them as true.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/Seasonality.JPG)
+
+Alternative Hypothesis
+
+To explain the Alternative Hypothesis, you can first explain what the null hypothesis is. Null Hypothesis is a statistical phenomenon that is used to test for possible rejection under the assumption that result of chance would be true.
+
+After this, you can say that the alternative hypothesis is again a statistical phenomenon which is contrary to the Null Hypothesis. Usually, it is considered that the observations are a result of an effect with some chance of variation.
+
+Univariate, bivariate and multivariate analysis
+
+The differences between univariate, bivariate and multivariate analysis are as follows:
+* Univariate: A descriptive statistical technique that can be differentiated based on the count of variables involved at a given instance of time.
+* Bivariate: This analysis is used to find the difference between two variables at a time.
+* Multivariate: The study of more than two variables is nothing but multivariate analysis. This analysis is used to understand the effect of variables on the responses.
+
+Eigenvectors and Eigenvalues
+
+Eigenvectors: Eigenvectors are basically used to understand linear transformations. These are calculated for a correlation or a covariance matrix.
+For definition purposes, you can say that Eigenvectors are the directions along which a specific linear transformation acts either by flipping, compressing or stretching.
+
+Eigenvalue: Eigenvalues can be referred to as the strength of the transformation or the factor by which the compression occurs in the direction of eigenvectors.
+
+difference between 1-Sample T-test, and 2-Sample T-test
+
+T-Tests are a type of hypothesis tests, by which you can compare means. Each test that you perform on your sample data, brings down your sample data to a single value i.e. T-value.  Refer below for the formula.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/tValue.JPG)
+Now, to explain this formula, you can use the analogy of the signal-to-noise ratio, since the formula is in a ratio format.
+
+Here, the numerator would be a signal and the denominator would be the noise.
+
+So, to calculate 1-Sample T-test, you have to subtract the null hypothesis value from the sample mean. If your sample mean is equal to 7 and the null hypothesis value is 2, then the signal would be equal to 5.
+
+So, we can say that the difference between the sample mean and the null hypothesis is directly proportional to the strength of the signal.
+
+Now, if you observe the denominator which is the noise, in our case it is the measure of variability known as the standard error of the mean. So, this basically indicates how accurately your sample estimates the mean of the population or your complete dataset.
+
+So, you can consider that noise is indirectly proportional to the precision of the sample.
+
+Now, the ratio between the signal-to-noise is how you can calculate the T-Test 1. So, you can see how distinguishable your signal is from the noise.
+
+To calculate, 2-Sample Test, you need to find out the ratio between the difference of the two samples to the null hypothesis.
+
+So, if I have to summarize for you, the 1-Sample T-test determines how a sample set holds against a mean, while the 2-Sample T-test determines if the mean between 2 sample sets is really significant for the entire population or purely by chance.
+
+Hypothesis Testing
+
+The different types of hypothesis testing are as follows:
+
+* T-test: T-test is used when the standard deviation is unknown and the sample size is comparatively small.
+* Chi-Square Test for Independence: These tests are used to find out the significance of the association between categorical variables in the population sample.
+* Analysis of Variance (ANOVA): This kind of hypothesis testing is used to analyze differences between the means in various groups. This test is often used similarly to a T-test but, is used for more than two groups.
+* Welch’s T-test: This test is used to find out the test for equality of means between two population samples.
+
+How to represent a Bayesian Network in the form of Markov Random Fields (MRF)
+
+To represent a Bayesian Network in the form of Markov Random Fields, you can consider the following examples:
+
+Consider two variables which are connected through an edge in a Bayesian network, then we can have a probability distribution that factorizes into a probability of A and then the probability of B. Whereas, the same network if we mention in Markov Random Field, it would be represented as a single potential function. Refer below:
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/Bayesian1.JPG)
+Well, that was a simple example to start with.  Now, moving onto a complex example where one variable is a parent of the other two. Here A is the parent variable and it points down to B and C. In such a case, the probability distribution would be equal to the probability of A and the conditional probability of B given A and C given A. Now, if you have to convert this into Markov Random Field, the factorization of the similarly structured graph, where we have the potential function of A/B edge and a potential function for A/C edge. Refer to the image below.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/Bayesian2.JPG)
+
+difference between variance and covariance
+
+Variance and Covariance are two mathematical terms which are used frequently in statistics. Variance basically refers to how apart numbers are in relation to the mean. Covariance, on the other hand, refers to how two random variables will change together. This is basically used to calculate the correlation between variables.
+
 # Data Analyst Interview Questions: SAS
+
+Statistical Analysis System(SAS) provided by SAS Institute itself is the most popular Data Analytics tool in the market. In simple words, SAS can process complex data and generate meaningful insights that would help organizations make better decisions or predict possible outcomes in the near future. So, this lets you mine, alter, manage and retrieve data from different sources and analyze it.
+
+Interleaving in SAS
+Interleaving in SAS means combining individual sorted SAS data sets into one sorted data set. You can interleave data sets using a SET statement along with a BY statement.In the example that you can see below, the data sets are sorted by the variable Age.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SAS/InterleavingSAS.JPG)
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SAS/SASQuery1.JPG)
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SAS/DoLoop.JPG)
