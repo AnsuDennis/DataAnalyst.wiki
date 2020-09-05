@@ -444,5 +444,112 @@ Click the drop down to the right of Dimensions on the Data pane and select “Cr
 Name the new field and create a formula.
 Take a look at the snapshot below:
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Tableau/CalculatedField.JPG)
+
+view underlying SQL Queries in Tableau?
+
+To view the underlying SQL Queries in Tableau, we mainly have two options:
+
+* Use the Performance Recording Feature: You have to create a Performance Recording to record the information about the main events you interact with the workbook. Users can view the performance metrics in a workbook created by Tableau.
+* * Help -> Settings and Performance -> Start Performance Recording.
+* * Help -> Setting and Performance -> Stop Performance Recording.
+* Reviewing the Tableau Desktop Logs: You can review the Tableau Desktop Logs located at C:UsersMy/DocumentsMy/Tableau Repository. For live connection to the data source, you can check log.txt and tabprotosrv.txt files. For an extract, check tdeserver.txt file.
+
+Design a view in a map such that if a user selects any country, the states under that country has to show profit and sales
+
+According to your question, you must have a country, state, profit and sales fields in your dataset.
+
+* Double-click on the country field.
+* Drag the state and drop it into Marks card.
+* Drag the sales and drop it into size.
+* Drag profit and drop it into color.
+* Click on size legend and increase the size.
+* Right-click on the country field and select show quick filter.
+* Select any country now and check the view.
+
+Difference between heat map and tree map
+
+A heat map is used for comparing categories with color and size. With heat maps, you can compare two different measures together. A treemap is a powerful visualization that does the same as that of the heat map. Apart from that, it is also used for illustrating hierarchical data and part-to-whole relationships.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Tableau/HeatVsTreeMap.JPG)
+
+
+aggregation and disaggregation of data
+
+**Aggregation of data**: Aggregation of data refers to the process of viewing numeric values or the measures at a higher and more summarized level of data. When you place a measure on a shelf, Tableau will automatically aggregate your data. You can determine whether the aggregation has been applied to a field or not, by simply looking at the function. This is because the function always appears in front of the field’s name when it is placed on a shelf.
+
+Example: Sales field will become SUM(Sales) after aggregation.
+
+You can aggregate measures using Tableau only for relational data sources. Multidimensional data sources contain aggregated data only. In Tableau, multidimensional data sources are supported only in Windows.
+
+**Disaggregation of data**: Disaggregation of data allows you to view every row of the data source which can be useful while analyzing measures.
+
+Example: Consider a scenario where you are analyzing results from a product satisfaction survey. Here the Age of participants is along one axis. Now, you can aggregate the Age field to determine the average age of participants, or you can disaggregate the data to determine the age at which the participants were most satisfied with their product.
+
+how to create stories in Tableau
+
+Stories are used to narrate a sequence of events or make a business use-case. The Tableau Dashboard provides various options to create a story. Each story point can be based on a different view or dashboard, or the entire story can be based on the same visualization, just seen at different stages, with different marks filtered and annotations added.
+
+To create a story in Tableau you can follow the below steps:
+
+* Click the **New Story** tab.
+* In the lower-left corner of the screen, choose a size for your story. Choose from one of the predefined sizes, or set a custom size, in pixels.
+* By default, your story gets its title from its sheet name. To **edit **it, double-click the title. You can also change your title’s font, color, and alignment. Click Apply to view your changes.
+* To start building your story, drag a sheet from the **Story tab** on the left and drop it into the **center of the view**.
+* Click **Add **a caption to **summarize **the story point.
+* To highlight a key takeaway for your viewers, drag a text object over to the story worksheet and type your comment.
+* To further highlight the main idea of this story point, you can change a filter or sort on a field in the view, then **save **your changes by clicking **Update **above the navigator box.
+
+how to embed views onto Web pages
+
+You can embed interactive Tableau views and dashboards into web pages, blogs, wiki pages, web applications, and intranet portals. Embedded views update as the underlying data changes, or as their workbooks are updated on Tableau Server. Embedded views follow the same licensing and permission restrictions used on Tableau Server. That is, to see a Tableau view that’s embedded in a web page, the person accessing the view must also have an account on Tableau Server.
+
+Alternatively, if your organization uses a core-based license on Tableau Server, a Guest account is available. This allows people in your organization to view and interact with Tableau views embedded in web pages without having to sign in to the server. Contact your server or site administrator to find out if the Guest user is enabled for the site you publish to.
+
+You can do the following to embed views and adjust their default appearance:
+
+* Get the embed code provided with a view: The Share button at the top of each view includes embedded code that you can copy and paste into your webpage. (The Share button doesn’t appear in embedded views if you change the showShareOptions parameter to false in the code.)
+* Customize the embed code: You can customize the embed code using parameters that control the toolbar, tabs, and more. For more information, see Parameters for Embed Code.
+* Use the Tableau JavaScript API: Web developers can use Tableau JavaScript objects in web applications. To get access to the API, documentation, code examples, and the Tableau developer community, see the Tableau Developer Portal.
+
 # Data Analyst Interview Questions: Puzzles
+
+The analytics industry predominantly relies on professionals who not only excel in various Data Analyzing tools available in the market but also on those professionals who have excellent problem-solving skills. The most important skill that you need to possess is the approach to the problem. Oh yes, your approach should also be in such a way that you should be able to explain to the interviewer.
+
+There are 3 mislabeled jars with Black and White balls in the first and the second jar respectively. The third jar contains a mixture of white and black balls. Now, you can pick as many balls as required to label each jar correctly.
+Tell the minimum number of balls to be picked up in this process of labeling the jars.
+
+If you notice the condition in the question, you will observe that there is a circular misplacement. By which I mean that, if Black is wrongly labeled as Black, Black cannot be labeled as White. So, it must be named as Back + White. If you consider that all the 3 jars are wrongly placed, that is, Black + White jar contains either the Black balls or the White balls, but not the both. Now, just assume you pick one ball from the Black + White jar and let us assume it to be a Black ball. So, obviously, you will name the jar as Black. However, the jar labeled Black cannot have Black + White. Thus, the third jar left in the process should be labeled Black + White. So, if you just pick up one ball, you can correctly label the jars.
+
+Pumpkin must be equally divided into 8 equal pieces. You can have only 3 cuts.
+ How do you think, will you make this possible?
+
+The approach to answering this question is simple. You just must cut the pumpkin horizontally down the center, followed by making 2 other cuts vertically intersecting each other. So, this would give you your 8 equal pieces.
+
+There are 5 lanes on a race track. One needs to find out the 3 fastest horses among the total of 25.
+Determine the minimum number of races to be conducted in order to find the fastest three cars.
+
+Now, you can start solving the problem by considering the number of cars racing. Since there are 25 cars racing with 5 lanes, there would be initially 5 races conducted, with each group having 5 cars. Next, a sixth race will be conducted between the winners of the first 5 races to determine the 3 fastest cars(let us say X1, Y1, and Z1).
+
+Now, suppose X1 is the fastest among the three, then that means A1 is the fastest car among the 25 cars racing. But the question is how to find the 2nd and the 3rd fastest? We cannot assume that Y1 and Z1 are 2nd and 3rd since it may happen that the rest cars from the group of X1s’ cars could be faster than Y1 and Z1. So, to determine this a 7th race is conducted between cars Y1, Z1, and the cars from X1’s group(X2, X3), and the second car from Y1’s group Y2.
+
+So, the cars that finish the 1st and 2nd is the 7th race are actually the 2nd and the 3rd fastest cars among all cars.
+
+Consider 10 stacks of 10 coins each, where each coin weighs 10 grams. But, one of the 10 stacks is defective, and this defective stack contains the coins of 9 grams each.
+Find the minimum number of weights needed to identify the defective stack.
+
+The solution to this puzzle is very simple. You just must pick 1 coin from the 1st stack, 2 coins from the 2nd stack, 3 coins from the 3rd stack and so on till 10 coins from the 10th stack. So, if you add the number of coins then it would be equal to 55.
+
+So, if none of the coins are defective then the weight would 55*10 = 550 grams.
+
+Yet, if stack 1 turns out to be defective, then the total weight would be 1 less then 550 grams, that is 549 grams. Similarly, if stack 2 was defective then the total weight would be equal to 2 less than 50 grams, that is 548 grams. Similarly, you can find for the other 8 cases.
+
+So, just one measurement is needed to identify the defective stack.
+
+Two buses running towards each other on the same track are moving at a speed of 40km/hr and are separated by 80km. A bird takes it flight from the bus A and flies towards bus B at a constant speed of 100km/hr. Once it reaches bus Y, it turns and starts flying back towards bus X. The bird keeps flying to and forth till both the buses collide.
+Find the distance traveled by the bird.
+
+The solution to the above problem can be as follows:
+
+* The velocity of the two buses approaching towards each other = (40 + 40)km/hr
+* The time taken for the buses to collide = 80km/hr = 1 hour.
+* The total distance traveled by the bird = 100km/hr * 1 hr = 100 km.
+So, that’s an end to this article on Data Analyst Interview Questions.
