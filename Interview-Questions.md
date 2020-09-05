@@ -287,20 +287,162 @@ Then, X1 – X3 would return X1 X2 X3
 
 and X1 — X3 would return  X1 X2 Y1 X3
 
+trailing 
+
+The trailing @ is commonly known as the column pointer. So, when we use the trailing @, in the Input statement, it gives you the ability to read a part of the raw data line, test it and decide how can the additional data be read from the same record.
+* The single trailing @ tells the SAS system to “hold the line”.
+* The double trailing @@ tells the SAS system to “hold the line more strongly”.
+An Input statement ending with @@ instructs the program to release the current raw data line only when there are no data values left to be read from that line. The @@, therefore, holds the input record even across multiple iterations of the data step.
+
+**What would be the result of the following SAS function (given that 31 Dec 2017 is Saturday)?**
+
+**Weeks  = intck (‘week’,’31 dec 2017’d,’01jan2018’d);**
+**Years    = intck (‘year’,’31 dec 2017’d,’01jan2018’d);**
+**Months = intck (‘month’,’31 dec 2017’d,’01jan2018’d);**
+
+Here, we will calculate the weeks between 31st December 2017 and 1st January 2018. 31st December 2017 was a Saturday. So 1st January 2018 will be a Sunday in the next week.
+* Hence, Weeks = 1 since both the days are in different weeks.
+* Years = 1 since both the days are in different calendar years.
+* Months = 1 since both the days are in different months of the calendar.
+
+PROC SQL
+
+PROC SQL is nothing but a simultaneous process for all the observations. The following steps occur when a PROC SQL gets executed:
+
+* SAS scans each and every statement in the SQL procedure and checks the syntax errors.
+* The SQL optimizer scans the query inside the statement. So, the SQL optimizer basically decides how the SQL query should be executed in order to minimize the runtime.
+* If there are any tables in the FROM statement, then they are loaded into the data engine where they can then be accessed in the memory.
+* Codes and Calculations are executed.
+* The Final Table is created in the memory.
+* The Final Table is sent to the output table described in the SQL statement.
+
+
+If you are given an unsorted data set, how will you read the last observation to a new dataset
+
+We can read the last observation to a new dataset using end = dataset option.
+
+For example:
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SAS/newDataset.JPG)
+Where newdataset is a new data set to be created and olddataset is the existing data set. last is the temporary variable (initialized to 0) which is set to 1 when the set statement reads the last observation.
+
+differences between the sum function and using “+” operator
+
+The SUM function returns the sum of non-missing arguments whereas “+” operator returns a missing value if any of the arguments are missing. Consider the following example.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SAS/Sumvs+1.JPG)
+In the output, the value of y is missing for 4th, 5th, and 6th observation as we have used the “+” operator to calculate the value of y.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SAS/Sumvs+2.JPG)
+
 # Data Analyst Interview Questions: SQL
 
+RDBMS is one of the most commonly used databases till date, and therefore SQL skills are indispensable in most of the job roles such as a Data Analyst. Knowing Structured Query Language, boots your path on becoming a data analyst, as it will be clear in your interviews that you know how to handle databases. 
+
+Default port for SQL
+
+The default TCP port assigned by the official Internet Number Authority(IANA) for SQL server is 1433.
+
+Database Management System (DBMS) 
+
+A Database Management System (DBMS) is a software application that interacts with the user, applications and the database itself to capture and analyze data. The data stored in the database can be modified, retrieved and deleted, and can be of any type like strings, numbers, images etc.
+
+There are mainly 4 types of DBMS, which are Hierarchical, Relational, Network, and Object-Oriented DBMS.
+* Hierarchical DBMS:  As the name suggests, this type of DBMS has a style of predecessor-successor type of relationship. So, it has a structure similar to that of a tree, wherein the nodes represent records and the branches of the tree represent fields.
+* Relational DBMS (RDBMS): This type of DBMS, uses a structure that allows the users to identify and access data in relation to another piece of data in the database.
+* Network DBMS: This type of DBMS supports many to many relations wherein multiple member records can be linked.
+* Object-oriented DBMS: This type of DBMS uses small individual software called objects. Each object contains a piece of data and the instructions for the actions to be done with the data.
+
+ACID 
+
+ACID is an acronym for Atomicity, Consistency, Isolation, and Durability. This property is used in the databases to ensure whether the data transactions are processed reliably in the system or not. If you have to define each of these terms, then you can refer below.
+* Atomicity: Refers to the transactions which are either completely successful or failed. Here a transaction refers to a single operation. So, even if a single transaction fails, then the entire transaction fails and the database state is left unchanged.
+* Consistency: This feature makes sure that the data must meet all the validation rules. So, this basically makes sure that the transaction never leaves the database without completing its state.
+* Isolation: Isolation keeps transactions separated from each other until they’re finished. So basically each and every transaction is independent. 
+* Durability: Durability makes sure that your committed transaction is never lost. So, this guarantees that the database will keep track of pending changes in such a way that even if there is a power loss, crash or any sort of error the server can recover from an abnormal termination.
+
+Normalization
+
+Normalization is the process of organizing data to avoid duplication and redundancy. There are many successive levels of normalization. These are called normal forms. Each consecutive normal form depends on the previous one. The first three normal forms are usually adequate.
+1. First Normal Form (1NF) – No repeating groups within rows
+1. Second Normal Form (2NF) – Every non-key (supporting) column value is dependent on the whole primary key.
+1. Third Normal Form (3NF) – Dependent solely on the primary key and no other non-key (supporting) column value.
+1. Boyce- Codd Normal Form (BCNF) –  BCNF is the advanced version of 3NF. A table is said to be in BCNF if it is 3NF and for every X ->Y, relation X should be the super key of the table.
+
+Some of the advantages are:
+* Better Database organization
+* More Tables with smaller rows
+* Efficient data access
+* Greater Flexibility for Queries
+* Quickly find the information
+* Easier to implement Security
+* Allows easy modification
+* Reduction of redundant and duplicate data
+* More Compact Database
+* Ensure Consistent data after modification
+
+Joins 
+
+The various types of joins used to retrieve data between tables are Inner Join, Left Join, Right Join and Full Outer Join. 
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SQL/Joins.JPG)
+* Inner join: Inner Join in MySQL is the most common type of join. It is used to return all the rows from multiple tables where the join condition is satisfied. 
+* Left Join:  Left Join in MySQL is used to return all the rows from the left table, but only the matching rows from the right table where the join condition is fulfilled.
+* Right Join: Right Join in MySQL is used to return all the rows from the right table, but only the matching rows from the left table where the join condition is fulfilled.
+* Full Join: Full join returns all the records when there is a match in any of the tables. Therefore, it returns all the rows from the left-hand side table and all the rows from the right-hand side table.
+
+Suppose you have a table of employee details consisting of columns names (employeeId, employeeName), and you want to fetch alternate records from a table. How do you think you can perform this task
+
+You can fetch alternate tuples by using the row number of the tuple. Let us say if we want to display the employeeId, of even records, then you can use the mod function and simply write the following query:
+
+Select employeeId from (Select rownumber, employeeId from employee) where mod(rownumber,2)=0
+
+where ‘employee’ is the table name. Similarly, if you want to display the employeeId of odd records, then you can write the following query
+
+Select employeeId from (Select rownumber, employeeId from employee) where mod(rownumber ,2)=1
+
+Consider the following two tables
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SQL/tableEx1.JPG)
+Now, write a query to get the list of customers who took the course more than once on the same day. The customers should be grouped by customer, and course and the list should be ordered according to the most recent date.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SQL/tableEx1-OP.JPG)
+
+Consider the below Employee_Details table. Here the table has various features such as Employee_Id, EmployeeName, Age, Gender, and Shift. The Shift has m = Morning Shift and e = Evening Shift. Now, you have to swap the ‘m’ and the ‘e’ values and vice versa, with a single update query. 
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SQL/tableEx2.JPG)
+
+UPDATE Employee_Details SET Shift = CASE Shift WHEN 'm' THEN 'e' ELSE 'm' END
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SQL/tableEx2-OP.JPG)
+
+Write a SQL query to get the third highest salary of an employee from Employee_Details table as illustrated below.
+
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SQL/tableEx3.JPG)
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SQL/tableEx3-OP.JPG)
+
+difference between NVL and NVL2 functions in SQL
+
+NVL(exp1, exp2) and NVL2(exp1, exp2, exp3) are functions which check whether the value of exp1 is null or not.
+
+If we use NVL(exp1,exp2) function, then if exp1 is not null, then the value of exp1 will be returned; else the value of exp2 will be returned. But, exp2 must be of the same data type of exp1.
+
+Similarly, if we use NVL2(exp1, exp2, exp3) function, then if exp1 is not null, exp2 will be returned, else the value of exp3 will be returned.
+
 # Data Analyst Interview Questions: Tableau
+
+Tableau is a business intelligence software which allows anyone to connect to the respective data. It visualizes and creates interactive, shareable dashboards. knowing Tableau will enhance your understanding of Data Analysis and Data Visualization.
+
+Power BI vs Tableau
+
+Dual Axis
+
+Dual Axis is a phenomenon provided by Tableau. This helps the users to view two scales of two measures in the same graph. Websites such as Indeed.com make use of dual axis to show the comparison between two measures and the growth of these two measures in a septic set of years. Dual axes let you compare multiple measures at once, having two independent axes layered on top of one another. Refer to the below image to see how it looks
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Tableau/DualAxis.JPG)
+
+difference between joining and blending in Tableau
+
+The **Joining **term is used when you are combining data from the same source, for example, worksheet in an Excel file or tables in an Oracle database. While **blending **requires two completely defined data sources in your report.
+
+How to create a calculated field in Tableau
+
+To create a calculated field in Tableau, you can follow the below steps:
+
+Click the drop down to the right of Dimensions on the Data pane and select “Create > Calculated Field”to open the calculation editor.
+Name the new field and create a formula.
+Take a look at the snapshot below:
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Tableau/CalculatedField.JPG)
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Tableau/HeatVsTreeMap.JPG)
 # Data Analyst Interview Questions: Puzzles
