@@ -12,51 +12,47 @@ There are three major types of machine learning.
 In reality the model will be a highly complex mathematical formula the arrows will be a data set and the goals will be various and quantifiable.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/ML/ML.png)
 
+Types/Examples of supervised learning
+* support vector Machines(SVMs) 
+* neural networks(NNs) 
+* **deep learning **
+* random forests models 
+* bayesian networks 
 
+Types/Examples of unsupervised learning
+* k-means is the most common 
+* **deep learning** 
+
+Deep learning is a relatively new revolutionary computational approach which is acclaimed as the State of the art ML today. It has a broad practical scope of application in all M-L areas because of the extremely high accuracy of its models. It is fundamentally different from the other approaches.
+
+relevant tools for ML into two categories - 
+* programming languages
+* software 
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/ML/Tools.png)
+ 
+Python and R are the two most popular tools across all columns. Their biggest advantage is that they can manipulate data and are integrated with the multiple data and data science software platforms. They are not just suitable for mathematical and statistical computations. However They are not able to address problems specific to some domains. One example is relational database management systems where SQL is used. 
+matlab is ideal for working with mathematical functions or matrix manipulations. That's why it is present in all categories except for big data. Matlab usage is a paid service and that's one of the reasons why it is losing ground to open source languages like R  and Python.
+
+R, Python and matlab combined with SQL will cover most of the tools used when working with traditional data BI and conventional data science.Apart from R and python people working in Big Data area are often proficient in other languages like Java or Scala. These two have not been developed specifically for doing statistical analyses. However they turn out to be very useful when combining data from multiple sources.
+
+SPSS is a very famous tool for working with traditional data and applying statistical analysis among the many applications we have plotted. 
+
+Apache HBase, Apache Hadoop and Mongo DB are software designed for working with big data 
+
+Power BI, SAS, Qlik Q and Tableau are top notch examples of software designed for business intelligence visualizations. In terms of predictive analytics EViews is mostly used for working with econometric time series models and stata for academical, statistical and econometric research where techniques like regression, cluster and factor analysis are constantly applied * Check further 
+
+Not every type of analysis can be considered business intelligence. In contrast a business analytics approach which is not data analytics and therefore not BI is SWOT analysis. SWOT(Strength Weakness Opportunities Threads) analysis is a famous type of qualitative analysis contributing to the strategical decision making of a company. It points out the strengths and weaknesses of running a particular business. So a SWOT analysis can improve the firm's strategy but it is not a data driven analysis.
+
+
+
+ 
+
+ 
 
 
 
  
 
 
-Artificial intelligence is simulating human knowledge and decision making with computers. We have only managed to reach AI through machine learning. 
-
-Business Intelligence BI includes all technology-driven tools involved in the process of analyzing, understanding and reporting available past data. It helps to make decisions, extract insights and extract ideas. It explain past performance. data skills + business knowledge & intuition   
-
-Traditional methods are set of methods that are derived mainly from statistics and are adapted for business. It is perfect for forecasting future performance with great accuracy.     
-
-Data cleansing (date cleaning or scrubbing)
-Dealing with missing values 
-
-Data shuffling 
-* prevents unwanted patterns 
-* improves predictive performance 
-* helps avoid misleading results 
-Instead of taking 1st 100 records, take 1st 100 after shuffling to ensure the data is random for analysis
-
-Data Masking 
-Analyse the information without compromising private details 
-* conceals the original data with random and false data 
-* conduct analysis 
-* keep all confidential information in secure place 
-ex: confidentiality preserving data mining 
- 
-Metrics 
-Aims at gauging business performance or progress. MEASURE - related to a simple descriptive statistics of past performance 
-Metrics = Measure + Business meaning 
-
-KPI(Key Performance indicators)
-= Metrics + Business Objectives 
-Key - related to your main business goals 
-Performance - how successfully you have performed within a specified timeframe 
-Indicators - generated only from users who have clicked on a link provided in your ad campaign 
-
-metric - the traffic of a page from your website that was visited by any type of user 
-KPI - the traffic generated only from users who have clicked on a link provided in your ad campaign 
- 
 
 
-
-Data vs Data Science
-![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/data/DataScience.jpg)
-Data can be traditional and big
