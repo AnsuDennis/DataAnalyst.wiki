@@ -44,15 +44,46 @@ Finally numbers like 2, 3, 10, 10.5 etc. can be both interval or ratio based on 
 At each of its vertices it shows the subtotal of the categories to its left. As you could see the Pareto diagram combines the strong sides of the bar and the pie chart. It is easy to compare the data both between categories and as a part of the total. It is designed to show how subtotals change with each additional category and provide us with a better understanding of our data 
 
 How to create graphs and tables for categorical variables 
-1. frequency distribution table - when we deal with numerical variables it makes much more sense to group the data into intervals
+
+**Frequency distribution table** - when we deal with numerical variables it makes much more sense to group the data into intervals
 and then find the corresponding frequencies.
 In this way we make a summary of the data that allows for a meaningful visual representation.
-Generally statisticians prefer working with groups of data that contain five to 20 intervals. However this varies from case to case and the correct choice of intervals largely depends on the amount
-of data we are working with in our example.
-The simple formula that we use is as follows.
-The interval with is equal to the largest number minus the smallest number divided by the number of
-desired intervals
+Generally statisticians prefer working with groups of data that contain five to 20 intervals. However this varies from case to case and the correct choice of intervals largely depends on the amount of data we are working with in our example. The simple formula that we use is as follows.
+The interval with is equal to the largest number minus the smallest number divided by the number of desired intervals. Here (100 - 1)/5 = 19.5 ~ 20. So interval will be 1 to 21, 21 to 41, 41 to 61, 61 to 81 and 81 to 101 
 
-2. histogram - The most common graph used to represent numerical data is the histogram
+interval = largest number - smallest number
+           ________________________________
+              number of desired intervals   
 
- 
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/FreqDistTable.JPG)
+The relative frequency is the frequency of a given interval as part of the total. 
+
+relative frequency =     frequency 
+                     _________________
+                      total frequency 
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/RelativeFreq.JPG)      
+
+1. Histogram - The most common graph used to represent numerical data is the histogram. the horizontal axis represent the numerical data and height equal to the frequency. Sometimes it is useful to plot the intervals against the relative rather than the absolute frequency as you can see the histogram looks the same visually but gives different information to the audience. relative frequency is made up of percentages. 
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/Histogram.JPG)
+2. Cross tables and scatter plots -  
+
+* The most common way to represent categorical variables are using cross tables or as some statisticians call them contingency
+tables.
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/crossTable.JPG)
+We can easily compare asset holdings for a specific investor or among investors.
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/sideBySideBarChart.JPG)
+
+* scatterplot is used in representing two numerical variables.Scatterplot usually represent lots and lots of observations.
+When interpreting a scatterplot a statistician is not expected to look into single data points.
+He will be much more interested in getting the main idea of how the data is distributed like uptrend, outliers .
+
+Three measures of central tendency
+* mean (population - μ and sample - x̄) : It is simple average. We can find the mean of a data set by adding up all of its components and then dividing them by their number. The mean is the most common measure of central tendency but it has a huge downside. It is easily effected by outliers.
+* median : It is basically the middle number in an ordered dataset. In order to calculate the median we have to order our data in ascending order the median of the data set is the number at position and plus 1 divided by 2 in the ordered list, where n is the number of observations. 
+* mode : It is the value that occurs most often. In general you often have multiple modes usually two or three modes are tolerable. But more than that would defeat the purpose of finding a mode.
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/MeanMedianMode.JPG)
+
+skewness
+
+The most commonly used tool to measure asymmetry is skewness. skewness indicates whether the observations in a dataset are concentrated on one side.
+
