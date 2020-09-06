@@ -25,7 +25,7 @@ Types/Examples of unsupervised learning
 
 Deep learning is a relatively new revolutionary computational approach which is acclaimed as the State of the art ML today. It has a broad practical scope of application in all M-L areas because of the extremely high accuracy of its models. It is fundamentally different from the other approaches.
 
-relevant tools for ML into two categories - 
+Relevant tools for data and data science into two categories - 
 * programming languages
 * software 
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/ML/Tools.png)
@@ -42,17 +42,3 @@ Apache HBase, Apache Hadoop and Mongo DB are software designed for working with 
 Power BI, SAS, Qlik Q and Tableau are top notch examples of software designed for business intelligence visualizations. In terms of predictive analytics EViews is mostly used for working with econometric time series models and stata for academical, statistical and econometric research where techniques like regression, cluster and factor analysis are constantly applied * Check further 
 
 Not every type of analysis can be considered business intelligence. In contrast a business analytics approach which is not data analytics and therefore not BI is SWOT analysis. SWOT(Strength Weakness Opportunities Threads) analysis is a famous type of qualitative analysis contributing to the strategical decision making of a company. It points out the strengths and weaknesses of running a particular business. So a SWOT analysis can improve the firm's strategy but it is not a data driven analysis.
-
-
-
- 
-
- 
-
-
-
- 
-
-
-
-
