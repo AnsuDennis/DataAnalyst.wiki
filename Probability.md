@@ -1,0 +1,1 @@
+By using probability and statistical data they can predict how likely each outcome is and make the right call for their firm.
