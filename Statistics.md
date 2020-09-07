@@ -194,3 +194,22 @@ It is a common mistake to believe that the distribution is the graph. In fact th
 
 The Normal Distribution
 
+
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/normalDistribution.JPG)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/normalDistributionCtrlStd.JPG)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/normalDistributionCtrlMean.JPG)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/StdNormalDistribution.JPG)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/CentralLmtTheorem.JPG)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/estimates&Params.JPG)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/confidenceInterval.JPG)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/StudentsT.JPG)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/confidenceIntervalFormula.JPG)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/HypothesisFormula.JPG)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/HypothesisLevelofSig.JPG)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/HypothesisLevelofError.JPG)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/linearRegression.JPG)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/linearRegressionGraph.JPG)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/CorelationvsRegression.JPG)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/regressionMetrics.JPG)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/OLS.JPG)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/Others.JPG)
