@@ -1,1 +1,98 @@
-Python Notes
+Program is a sequence of instructions that designate how to execute a computation. Taking a task and writing it down in a programming language that the computer can understand and execute is programming.
+
+There were two main reasons you should learn Python.
+* First it has several technical advantages compared to other programming languages.
+* And second it's practical application covers several industries
+
+It is a powerful computational tool when we have to solve complicated tasks in the field of finance, econometrics, economics, data science and machine learning.
+
+It is an open source, general purpose, high level programming language. 
+
+1. Open source means it is free.Python has a large and active scientific community with access to the software source code and contributes to its continuous development and upgrading depending on users needs. This is the main reason Python is cross-platform. It is available for all major operating systems.
+2. General purpose 
+* suitable for analysis of financial data 
+* other fields : ex used for web programming through the Django framework 
+* interoperability with C, Java, R and others 
+3. High level languages employ syntax a lot closer to human logic which makes the language easier to learn and implement.
+
+Python is perfect to tackle big data as it gives us flexibility to conclude. Python's popularity lies on two main pillars.
+* One is that it is an easy to learn programming language designed to be highly readable with a syntax quite clear and intuitive and 
+* The second reason is its user friendliness does not take away from its strength. 
+
+You'll need the help of a specific software or an application namely the Jupyter notebook app to program in Python. 
+Jupyter is a server client application that allows you to edit your code through a web browser with programs designed to read and execute code in a specific programming language like Python
+
+There are various ways to install Python on your computer but if you are a new Python user it is highly recommended to install anaconda. Anaconda will not only install Python but also the Jupyter notebook app as well as many packages for scientific computing and data science.
+
+Jupyter dashboard 
+--> notes once u create and run files 
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/JupyterDashboard.png)
+Remember you can have as many running files as you like and once loaded a file is considered a running file. Until you do not specifically shut it down.
+
+When you create a new Python notebook file, it will be recorded in the IPython notebook format or .IPYNB for brief 
+
+keyboard shortcuts 
+--> notes after practicing 
+
+markdown cell - It is a cell that contains strictly documentation text not executed as a code. 
+
+Python 2 vs Python 3
+
+The difference between Python 2 vs Python 3 are below 
+print vs print() - Python 2 uses print command while Python 3 uses print() for the same function. print is a keyword while print() is a function.  
+integer division - In Python 2 the ratio of 2 integers is always an integer ex 16/3 = 5 while in quotient is converted into a float so 16/3 = 5.333
+range() vs xrange() - Python 3 range is similar to xrange in Python 2
+
+Variables - represent your data input  
+Python is case sensitive so y is not same as Y
+It is very important that the number of variables on that line equals the number of values. ex: x,y=(1,2) assigns 1 to x and 2 to y. However x,y=(1,2,3) will give "ValueError: too many values to unpack" error 
+
+Variable types 
+int
+float - Floating points(floats) are real numbers with a decimal point 
+bool - Boolean type value is  true or false value corresponding to the machine's logic of understanding ones and zeros. Two boolean values a variable can have are True or False and they must be written with capital letters. If not written in capital letters, Python won't recognize your variable as a boolean and will display an error message
+
+Python can automatically guess the type of data you are entering. It is within its capabilities to know for sure whether you have assigned an integer a float a boolean or a string.
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/Python2vsPython3.JPG)
+
+arithmetic operators
+
+1. +
+1. -
+1. *
+1. /
+1. % : Obtain the remainder of the division 
+1. ** : calculate left operand to the power of right operand  ex : 5**3 = 125
+
+Other operators
+1. = : assign value to the same variable  
+1. # : Add a comment to the code. no output is generated, visible only to the programmer 
+1. \ : putting backslash where you would like the end of the first line to be indicates you will continue the same command on a new line 
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/useBackslash1.jpg)
+
+Comparison operators
+1. == : checks for "Equal" condition and gives boolean output 
+1. != : checks for "Not equal to" condition and gives boolean output   
+1. >
+1. <
+1. >=
+1. <=
+
+Logical operators (Boolean operators) 
+1. and : checks whether the two statements around it is true. 
+1. or : checks whether at least one of the two statements around it is true 
+1. not : leads to the opposite of the given statement. ex: not True = False 
+
+When you combine these logical operators in a statement, **precedence is for NOT, then AND and finally OR** 
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/logicalOperators.png)
+
+-- Get Notes
+indexing 
+indentation for structuring
+ 
+identity operators 
+1. is : similar to "==". ex : 5 is 6 compares 5 and 6 and returns False
+1. is not : similar to "!=". ex : 5 is not 6 compares 5 and 6 and returns True
+
+Conditional Statements
+
