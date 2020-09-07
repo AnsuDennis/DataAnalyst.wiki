@@ -144,13 +144,53 @@ Creating a scatter plot in Excel
 
 Three measures of central tendency
 
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/MeanMedianMode1.JPG)
 * mean (population - μ and sample - x̄) : It is simple average. We can find the mean of a data set by adding up all of its components and then dividing them by their number. The mean is the most common measure of central tendency but it has a huge downside. It is easily effected by outliers.
 * median : It is basically the middle number in an ordered dataset. In order to calculate the median we have to order our data in ascending order the median of the data set is the number at position and plus 1 divided by 2 in the ordered list, where n is the number of observations. 
 * mode : It is the value that occurs most often. In general you often have multiple modes usually two or three modes are tolerable. But more than that would defeat the purpose of finding a mode.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/MeanMedianMode.JPG)
-![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/MeanMedianMode.JPG)
 
-skewness
+Skewness
 
-The most commonly used tool to measure asymmetry is skewness. skewness indicates whether the observations in a dataset are concentrated on one side.
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/Skewness.JPG)
+Skewness is a measure of asymmetry that indicates whether the observations in a dataset are concentrated on one side.
+
+* Right(positive) skewness looks like the one in the graph. It means that the **outliers **are to the right (long tail to the right)
+* Left(negative) skewness means that the outliers are to the left
+
+Usually,you will use software to calculate skewness 
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/SkewnessFormula.JPG)
+Calculating skewness in Excel **=SKEW()**
+
+Variance and standard deviation
+
+Variance and standard deviation measure the dispersion of a set of data points around its mean value. 
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/StdDeviation.JPG)
+
+There are different formulas for population and sample variance standard deviation. This is due to the fact that the sample formulas are the unbiased estimators of the population formulas
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/StdDeviationFormula.JPG)
+
+Calculating variance in Excel:
+
+Sample variance ::=**VAR.S()**
+Population variance ::=**VAR.P()**
+Sample standard deviation **STDEV.S()**
+Population standard deviation ::=**STDEV.P()**
+
+Covariance and correlation
+
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/CovariancevsCorrelation.JPG)
+
+Distributions
+
+inferential statistics refers to methods that rely on probability theory and distributions in particular to predict population values based on sample data. A distribution is a function that shows the possible values for a variable and how often they occur.
+In probability theory and statistics, a probability distribution is a mathematical function that, stated in simple terms, can be thought of as providing the probabilities of occurrence of different possible outcomes in an experiment. In statistics, when we talk about distributions we usually mean probability distributions. 
+
+Examples
+Normal distribution, Student’s T distribution, Poisson distribution, Uniform distribution, Binomial distribution
+
+It is a common mistake to believe that the distribution is the graph. In fact the distribution is the ‘rule' that determines how values are positioned in relation to each other. Very often, we use a graph to visualize the data. Since different distributions have a particular graphical representation, statisticians like to plot them
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/Distribution.JPG)
+
+The Normal Distribution
 
