@@ -72,16 +72,12 @@ Numerical variables. Frequency distribution table and histogram
 **Frequency distribution table** - 
 Frequency distribution tables for numerical variables are different than the ones for categorical. When we deal with numerical variables it makes much more sense to group the data into intervals and then find the corresponding frequencies. In this way we make a summary of the data that allows for a meaningful visual representation. Generally statisticians prefer working with groups of data that contain five to 20 intervals. However this varies from case to case and the correct choice of intervals largely depends on the amount of data we are working with in our example. The simple formula that we use is as follows. Here (100 - 1)/5 = 19.5 ~ 20. So interval will be 1 to 21, 21 to 41, 41 to 61, 61 to 81 and 81 to 101 
 
-interval width = largest number - smallest number
-                 ________________________________
-                   number of desired intervals   
+interval width = (largest number - smallest number) / number of desired intervals   
 
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/FreqDistTable.JPG)
 The tables show the interval, the absolute frequency and sometimes it is useful to also include the relative (and cumulative) frequencies.The relative frequency is the frequency of a given interval as part of the total. 
 
-relative frequency =     frequency 
-                     _________________
-                      total frequency 
+relative frequency =     frequency / total frequency 
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/RelativeFreq.JPG)     
 
 **Histogram** - 
@@ -153,6 +149,7 @@ Three measures of central tendency
 Skewness
 
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/Skewness.JPG)
+
 Skewness is a measure of asymmetry that indicates whether the observations in a dataset are concentrated on one side.
 
 * Right(positive) skewness looks like the one in the graph. It means that the **outliers **are to the right (long tail to the right)
@@ -160,6 +157,7 @@ Skewness is a measure of asymmetry that indicates whether the observations in a 
 
 Usually,you will use software to calculate skewness 
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/SkewnessFormula.JPG)
+
 Calculating skewness in Excel **=SKEW()**
 
 Variance and standard deviation
@@ -183,7 +181,7 @@ Covariance and correlation
 
 Distributions
 
-inferential statistics refers to methods that rely on probability theory and distributions in particular to predict population values based on sample data. A distribution is a function that shows the possible values for a variable and how often they occur.
+Inferential statistics refers to methods that rely on probability theory and distributions in particular to predict population values based on sample data. A distribution is a function that shows the possible values for a variable and how often they occur.
 In probability theory and statistics, a probability distribution is a mathematical function that, stated in simple terms, can be thought of as providing the probabilities of occurrence of different possible outcomes in an experiment. In statistics, when we talk about distributions we usually mean probability distributions. 
 
 Examples
@@ -194,22 +192,132 @@ It is a common mistake to believe that the distribution is the graph. In fact th
 
 The Normal Distribution
 
-
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/normalDistribution.JPG)
+
+Controlling for the standard deviation
+
+Keeping the standard deviation constant, the graph of a normal distribution with:
+* a smaller mean would look in the same way, but be situated to the left (in gray)
+* a larger mean would look in the same way, but be situated to the right (in red)
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/normalDistributionCtrlStd.JPG)
+
+Controlling for the mean
+
+Keeping the mean constant, a normal distribution with:
+* a smaller standard deviation would be situated in the same spot, but have a higher peak and thinner tails (in red)
+* a larger standard deviation would be situated in the same spot, but have a lower peak and fatter tails (in gray)
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/normalDistributionCtrlMean.JPG)
+
+The Standard Normal Distribution
+
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/StdNormalDistribution.JPG)
+
+The Central Limit Theorem
+
+The Central Limit Theorem (CLT) is one of the greatest statistical insights. It states that no matter the underlying distribution of the dataset, the sampling distribution of the means would approximate a normal distribution. Moreover, the mean of the sampling distribution would be equal to the mean of the original distribution and the variance would be n times smaller, where n is the size of the samples. The CLT applies whenever we have a sum or an average of many variables (e g sum of rolled numbers when rolling dice).
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/CentralLmtTheorem.JPG)
+
+Estimators and Estimates
+
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/estimates&Params.JPG)
+
+Confidence Intervals and the Margin of Error
+
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/confidenceInterval.JPG)
+
+Student’s T Distribution
+
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/StudentsT.JPG)
+
+Formulas for Confidence Intervals
+
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/confidenceIntervalFormula.JPG)
-![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/HypothesisFormula.JPG)
+
+Scientific method
+
+The ‘scientific method’ is a procedure that has characterized natural science since the 17 th century. It consists in systematic observation, measurement, experiment, and the formulation, testing and modification of hypotheses. Since then we’ve evolved to the point where most people and especially professionals realize that pure observation can be deceiving. Therefore, business decisions are increasingly driven by data. That’s also the purpose of data science.
+
+While we don’t ‘name' the scientific method in the videos, that’s the underlying idea. There are several steps you would follow to reach a data driven decision (pictured)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/dataDrivenDecision.JPG)
+
+Hypotheses
+
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/hypothesis.JPG)
+
+A hypothesis is “an idea that can be tested”. 
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/hypothesisExample.JPG)
+
+Decisions you can take
+
+When testing, there are two decisions that can be made: to accept the null hypothesis or to reject the null hypothesis
+* To accept the null means that there isn’t enough data to support the change or the innovation brought by the alternative
+* To reject the null means that there is enough statistical evidence that the status quo is not representative of the truth
+
+Given a two tailed test:
+
+Graphically, the tails of the distribution show when we reject the null hypothesis (‘rejection region’)
+Everything which remains in the middle is the ‘acceptance region’
+The rationale is: if the observed statistic is too far away from 0 (depending on the significance level), we reject the null. Otherwise, we accept it.
+
+Different ways of reporting the result
+
+**Accept**
+At x% significance, we accept the null hypothesis
+At x% significance, A is not significantly different from B
+At x% significance, there is not enough statistical evidence that...
+At x% significance, we cannot reject the null hypothesis
+
+**Reject**
+At x% significance, we reject the null hypothesis
+At x% significance, A is significantly different from B
+At x% significance, there is enough statistical evidence...
+At x% significance, we cannot say that *restate the null*
+
+Level of significance and types of tests
+
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/HypothesisLevelofSig.JPG)
+
+Statistical errors (Type I Error and Type II Error)
+
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/HypothesisLevelofError.JPG)
+The probability of committing Type I error (False positive) is equal to the significance level α.
+The probability of committing Type II error (False negative) is equal to the beta β and is called ‘power of the test’.
+
+P-value
+
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/pValue.JPG)
+Should you need to calculate a p value ‘manually‘ we suggest using an online p value calculator
+
+Formulae for Hypothesis Testing
+
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/HypothesisFormula.JPG)
+
+What is linear regression?
+
+Regression analysis is one of the most widely used methods for prediction. Linear regression is probably the most fundamental machine learning method out there and a starting point for the advanced analytical learning path of every aspiring data scientist.
+
+A linear regression is a linear approximation of a causal relationship between two or more variables. Regression models are highly valuable, as they are one of the most common ways to make inferences and predictions. Apart from this, regression analysis is also employed to determine and assess factors that affect a certain outcome in a meaningful way.
+As many other statistical techniques, regression models help us make predictions about the population based on sample data.
+
+Get **sample **data > Design a model > Make predictions about the whole **population **
+
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/linearRegression.JPG)
+As many other statistical techniques, regression models help us make predictions about the population based on sample data.
+
+Geometrical representation of linear regression
+
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/linearRegressionGraph.JPG)
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/CorelationvsRegression.JPG)
+
+Summary table and important regression metrics
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/regressionMetrics.JPG)
+
+OLS assumptions
+
+OLS(ordinary least squares) is one of the most common methods for estimating the linear regression equation. However, its simplicity implies that it cannot be always used. Therefore, all OLS regression assumptions should be met before we can rely on this method of estimation.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/OLS.JPG)
+
+Other methods for finding the regression line
+
+OLS (ordinary least squares) is just the beginning. OLS is the simplest, although often sufficient method to estimate the regression line. In fact, there are more complex methods that are more appropriate for certain datasets and problems.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/Others.JPG)
