@@ -29,58 +29,125 @@ Based on the types of data we can have categorical and numerical data.
 
 Based on the levels of measurement we can have qualitative and quantitative data.
 * Qualitative data can be nominal or ordinal 
-* * Nominal variables variables are like the categories. For example car brands like Mercedes BMW or Audi or the four seasons, winter, spring and summer and autumn. They aren't numbers and cannot be ordered. 
-* * Ordinal data on the other hand consists of groups in categories which follow a strict order. For example rating lunch as disgusting, unappetising, neutral, tasty and delicious. Although we have words and not numbers, it is obvious that these preferences are ordered from negative to positive.
+* * Nominal variables represents categories that cannot be put in any order. For example car brands like Mercedes BMW or Audi or the four seasons, winter, spring and summer and autumn. They aren't numbers and cannot be ordered. 
+* * Ordinal data on the other hand represents categories that follow a strict order. For example rating lunch as disgusting, unappetising, neutral, tasty and delicious. Although we have words and not numbers, it is obvious that these preferences are ordered from negative to positive.
 * Quantitative data can be interval and ratio 
-* * Interval can not represent a ratio of things and doesn't have a true zero.Temperature is the most common example of an interval variable.Due to the fact that zero degrees Celsius and zero degrees Fahrenheit are not true zeros. These scales were artificially created by humans for convenience. 
-* * Ratios have a true zero. Most things we observe in the real world are ratios. Their name comes from the fact that they can represent ratios of things. Other examples are number of objects and in general distance and time. 
+* * Interval represent numbers which doesn't have a true zero.Temperature is the most common example of an interval variable.Due to the fact that zero degrees Celsius and zero degrees Fahrenheit are not true zeros. These scales were artificially created by humans for convenience. 
+* * Ratios represent numbers which have a true zero. Most things we observe in the real world are ratios. Their name comes from the fact that they can represent ratios of things. Other examples are number of objects and in general distance and time. degrees Kelvin is also considered ratio as it has true zero.   
 Finally numbers like 2, 3, 10, 10.5 etc. can be both interval or ratio based on the context .
 
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/RepresentationOfCategorical.png)
-* frequency distribution - has two columns : the category and the corresponding frequency
-* bar chart also known as column chart - the vertical axis shows the number of units sold/frequency while each bar represents a different category indicated on the horizontal axis. 
-* pie chart - In order to build pie chart, we need to calculate what percentage of the total each frequency represents in statistics. This is known as relative frequency. All relative frequencies add up to 100 percent. pie charts are especially useful when we want to not only compare items among each other but also see their share of the total. 
-* Pareto diagram - Pareto diagram is nothing more than a special type of bar chart where categories are shown in descending order of frequency. Once you order the category by frequency draw a bar chart followed by curve on the same graph showing the cumulative frequency. The cumulative frequency is the sum of the relative frequencies. It starts as the frequency of the first brand and then we add the second the third and so on until it finishes at 100 percent. 
+* Frequency distribution - Frequency distribution tables show the category and its corresponding absolute frequency.
+- In Excel, we can either hard code the frequencies or count them with a count function. This will come up later on.
+Total formula: =SUM()
+* bar chart - Bar charts are very common. Each bar represents a category. On the y-axis we have the absolute frequency.
+- Bar charts are also called clustered column charts in Excel. Choose your data, Insert -> Charts -> Clustered column or Bar chart.
+* pie chart - In order to build pie chart, we need to calculate what percentage of the total each frequency represents in statistics. This is known as relative frequency. All relative frequencies add up to 100 percent. 
+Pie charts are especially useful when we want to not only compare items among each other but also see their share of the total. Pie charts are used when we want to see the share of an item as a part of the total. Market share is almost always represented with a pie chart.
+- In excel, Pie charts are created in the following way: Choose your data, Insert -> Charts -> Pie chart
+* Pareto diagram - The Pareto diagram is a special type of bar chart where the categories are shown in descending order of frequency, and a separate curve shows the cumulative frequency.
+
+The cumulative frequency is the sum of the relative frequencies. It starts as the frequency of the first brand and then we add the second the third and so on until it finishes at 100 percent. 
 At each of its vertices it shows the subtotal of the categories to its left. As you could see the Pareto diagram combines the strong sides of the bar and the pie chart. It is easy to compare the data both between categories and as a part of the total. It is designed to show how subtotals change with each additional category and provide us with a better understanding of our data 
 
-How to create graphs and tables for categorical variables 
+Creating Pareto diagrams in Excel:
 
-**Frequency distribution table** - when we deal with numerical variables it makes much more sense to group the data into intervals
-and then find the corresponding frequencies.
-In this way we make a summary of the data that allows for a meaningful visual representation.
-Generally statisticians prefer working with groups of data that contain five to 20 intervals. However this varies from case to case and the correct choice of intervals largely depends on the amount of data we are working with in our example. The simple formula that we use is as follows.
-The interval with is equal to the largest number minus the smallest number divided by the number of desired intervals. Here (100 - 1)/5 = 19.5 ~ 20. So interval will be 1 to 21, 21 to 41, 41 to 61, 61 to 81 and 81 to 101 
+1. Order the data in your frequency distribution table in descending order.
+1. Create a bar chart.
+1. Add a column in your frequency distribution table that measures the cumulative frequency.
+1. Select the plot area of the chart in Excel and Right click.
+1. Choose Select series.
+1. Click Add
+1. Series name doesn’t matter. You can put ‘Line’
+1. For Series values choose the cells that refer to the cumulative frequency.
+1. Click OK. You should see two side-by-side bars.
+1. Select the plot area of the chart and Right click.
+1. Choose Change Chart Type.
+1. Select Combo.
+1. Choose the type of representation from the dropdown list. Your initial categories should be ‘Clustered Column’. Change the second series, that you called ‘Line’, to ‘Line’.
+1. Done.
 
-interval = largest number - smallest number
-           ________________________________
-              number of desired intervals   
+Numerical variables. Frequency distribution table and histogram
+
+**Frequency distribution table** - 
+Frequency distribution tables for numerical variables are different than the ones for categorical. When we deal with numerical variables it makes much more sense to group the data into intervals and then find the corresponding frequencies. In this way we make a summary of the data that allows for a meaningful visual representation. Generally statisticians prefer working with groups of data that contain five to 20 intervals. However this varies from case to case and the correct choice of intervals largely depends on the amount of data we are working with in our example. The simple formula that we use is as follows. Here (100 - 1)/5 = 19.5 ~ 20. So interval will be 1 to 21, 21 to 41, 41 to 61, 61 to 81 and 81 to 101 
+
+interval width = largest number - smallest number
+                 ________________________________
+                   number of desired intervals   
 
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/FreqDistTable.JPG)
-The relative frequency is the frequency of a given interval as part of the total. 
+The tables show the interval, the absolute frequency and sometimes it is useful to also include the relative (and cumulative) frequencies.The relative frequency is the frequency of a given interval as part of the total. 
 
 relative frequency =     frequency 
                      _________________
                       total frequency 
-![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/RelativeFreq.JPG)      
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/RelativeFreq.JPG)     
 
-1. Histogram - The most common graph used to represent numerical data is the histogram. the horizontal axis represent the numerical data and height equal to the frequency. Sometimes it is useful to plot the intervals against the relative rather than the absolute frequency as you can see the histogram looks the same visually but gives different information to the audience. relative frequency is made up of percentages. 
+**Histogram** - 
+The most common graph used to represent numerical data is the histogram. the horizontal axis represent the numerical data and height equal to the frequency. Each bar has width equal to the width of the interval. The bars are touching as there is continuation between intervals: where one ends -> the other begins.
+Sometimes it is useful to plot the intervals against the relative rather than the absolute frequency as you can see the histogram looks the same visually but gives different information to the audience. relative frequency is made up of percentages. 
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/Histogram.JPG)
-2. Cross tables and scatter plots -  
 
-* The most common way to represent categorical variables are using cross tables or as some statisticians call them contingency
-tables.
+Creating the frequency distribution table in Excel
+
+1. Decide on the number of intervals you would like to use
+1. Find the interval width (using a the formula above)
+1. Start your 1 st interval at the lowest value in your dataset
+1. Finish your 1 st interval at the lowest value + the interval width.(= start_interval_cell + interval_width_cell)
+1. Start your 2 nd interval where the 1 st stops (that's a formula as well - just make the starting cell of interval 2 = the ending of interval 1)
+1. Continue in this way until you have created the desired number of intervals
+1. Count the absolute frequencies using the following COUNTIF formula 
+=COUNTIF( dataset_range ,">=“&interval start) - COUNTIF( dataset_range ,">“&interval end)
+1. In order to calculate the relative frequencies, use the following formula =absolute_frequency_cell / number_of_observations
+1. In order to calculate the cumulative frequencies
+* The first cumulative frequency is equal to the relative frequency
+* Each consecutive cumulative frequency = previous cumulative frequency + the respective relative frequency
+ 
+Creating a histogram in Excel
+
+1. Choose your data
+1. **Insert -> Charts -> Histogram**
+1. To change the number of bins (intervals) 
+* Select the x axis
+* Click **Chart Tools -> Format -> Axis options**
+* You can select the bin width (interval width), number of bins, etc
+
+Graphs and tables for relationships between variables. 
+
+1. Cross tables  
+
+Cross tables (or contingency tables) are used to represent categorical variables. One set of categories is labeling the rows and another is labeling the columns. We then fill in the table with the applicable data. It is a good idea to calculate the totals. Sometimes, these tables are constructed with the relative frequencies as shown in the table below:
+
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/crossTable.JPG)
 We can easily compare asset holdings for a specific investor or among investors.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/sideBySideBarChart.JPG)
+A common way to represent the data from a cross table is by using a side-by-side bar chart
 
-* scatterplot is used in representing two numerical variables.Scatterplot usually represent lots and lots of observations.
-When interpreting a scatterplot a statistician is not expected to look into single data points.
-He will be much more interested in getting the main idea of how the data is distributed like uptrend, outliers .
+Creating a side-by-side chart in Excel
+
+* Choose your data.
+* **Insert -> Charts -> Clustered Column**
+Selecting more than one series groups of data will automatically prompt Excel to create a side-by-side bar (column) chart
+
+2. Scatterplot 
+
+When we want to represent two numerical variables on the same graph, we usually use a scatter plot. Scatter plots are useful especially later on, when we talk about regression analysis, as they help us detect patterns (linearity, homoscedasticity). Scatter plots usually represent lots and lots of data. Typically, we are not interested in single observations, but rather in the structure of the dataset. more interested in getting the main idea of how the data is distributed like uptrend, outliers.
+
+A scatter plot that looks in the following way(down) represents data that **doesn’t have a pattern**. Completely vertical 'forms' show no association Conversely, the plot above shows a linear pattern, meaning that the observations move together.
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/scatterPlot.JPG)
+
+Creating a scatter plot in Excel
+
+1. Choose the two datasets you want to plot
+1. **Insert -> Charts -> Scatter**
 
 Three measures of central tendency
+
 * mean (population - μ and sample - x̄) : It is simple average. We can find the mean of a data set by adding up all of its components and then dividing them by their number. The mean is the most common measure of central tendency but it has a huge downside. It is easily effected by outliers.
 * median : It is basically the middle number in an ordered dataset. In order to calculate the median we have to order our data in ascending order the median of the data set is the number at position and plus 1 divided by 2 in the ordered list, where n is the number of observations. 
 * mode : It is the value that occurs most often. In general you often have multiple modes usually two or three modes are tolerable. But more than that would defeat the purpose of finding a mode.
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/MeanMedianMode.JPG)
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/Statistics/MeanMedianMode.JPG)
 
 skewness
