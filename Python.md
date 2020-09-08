@@ -222,3 +222,20 @@ for i in list:
 
 ### While loops
 
+every value in Python is an object. object oriented programming refers to the concept of interacting with one or more objects.Java, PHP, Python and C++ are languages supporting OOP. 
+
+
+A module is a pre-written code containing definitions of variables functions and classes.
+Its charm lies in the fact it can be loaded in all new programs and we need not rewrite the code manually
+at the beginning of a new program 
+
+a package is a collection or directory of related python modules.Sometimes people use the term library when referring to a package.
+Python standard library is a collection of modules available as soon as you install Python.
+
+There are four ways to import a module 
+1. The syntax would allow you to omit the name of the module and the dot operator when calling this function
+
+You see the fourth option is usually frowned upon by specialists but it can be appropriate for interactive
+sessions.
+
+Suppose you imported everything from math and then you imported a second module that contains an sqrt function. Python will choose one of the two functions but you won't be able to select the one that should be applied.
