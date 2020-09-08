@@ -101,9 +101,9 @@ indentation for structuring
 
 syntax : 
 
-**if condition : **
+if condition : 
 
-             **condition code  **  
+        condition code 
  
 * we should use the double equality sign here when we are checking condition 
 * colon will tell the computer what to do if the condition we just wrote has been satisfied 
@@ -113,33 +113,33 @@ syntax :
 
 syntax : 
 
-**if condition : **
+if condition : 
 
-             **condition code  **  
+        condition code 
  
-**else : **
+else : 
 
-             **else code  **  
+        else code   
 
 ### ELIF ELSE
 
 syntax : 
 
-**if condition : **
+if condition : 
 
-             **condition code  1**   
+        condition code   
 
-**elif condition : **
+elif condition : 
 
-             **condition code  2**   
-
-**elif condition : **
-
-             **condition code  3**  
+        condition code 
  
-----------------------------------
+elif condition : 
 
-**else : **
+        condition code 
 
-             **else code  **  
+---
+
+else : 
+
+        else code   
 
