@@ -6,8 +6,8 @@ There were two main reasons you should learn Python.
 
 It is a powerful computational tool when we have to solve complicated tasks in the field of finance, econometrics, economics, data science and machine learning.
 
+### Features 
 It is an open source, general purpose, high level programming language. 
-
 1. Open source means it is free.Python has a large and active scientific community with access to the software source code and contributes to its continuous development and upgrading depending on users needs. This is the main reason Python is cross-platform. It is available for all major operating systems.
 2. General purpose 
 * suitable for analysis of financial data 
@@ -31,23 +31,24 @@ Remember you can have as many running files as you like and once loaded a file i
 
 When you create a new Python notebook file, it will be recorded in the IPython notebook format or .IPYNB for brief 
 
-keyboard shortcuts 
+### keyboard shortcuts 
 --> notes after practicing 
 
 markdown cell - It is a cell that contains strictly documentation text not executed as a code. 
 
-Python 2 vs Python 3
+### Python 2 vs Python 3
 
 The difference between Python 2 vs Python 3 are below 
 print vs print() - Python 2 uses print command while Python 3 uses print() for the same function. print is a keyword while print() is a function.  
 integer division - In Python 2 the ratio of 2 integers is always an integer ex 16/3 = 5 while in quotient is converted into a float so 16/3 = 5.333
 range() vs xrange() - Python 3 range is similar to xrange in Python 2
 
-Variables - represent your data input  
+## Variables 
+- represent your data input  
 Python is case sensitive so y is not same as Y
 It is very important that the number of variables on that line equals the number of values. ex: x,y=(1,2) assigns 1 to x and 2 to y. However x,y=(1,2,3) will give "ValueError: too many values to unpack" error 
 
-Variable types 
+### Variable types 
 int
 float - Floating points(floats) are real numbers with a decimal point 
 bool - Boolean type value is  true or false value corresponding to the machine's logic of understanding ones and zeros. Two boolean values a variable can have are True or False and they must be written with capital letters. If not written in capital letters, Python won't recognize your variable as a boolean and will display an error message
@@ -55,30 +56,30 @@ bool - Boolean type value is  true or false value corresponding to the machine's
 Python can automatically guess the type of data you are entering. It is within its capabilities to know for sure whether you have assigned an integer a float a boolean or a string.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/Python2vsPython3.JPG)
 
-arithmetic operators
+### Arithmetic operators
 
-1. +
-1. -
-1. *
-1. /
+1. + : Add
+1. - : Subtract
+1. * : Multiply
+1. / : Divide 
 1. % : Obtain the remainder of the division 
 1. ** : calculate left operand to the power of right operand  ex : 5**3 = 125
 
-Other operators
+### Other operators
 1. = : assign value to the same variable  
-1. # : Add a comment to the code. no output is generated, visible only to the programmer 
+1. "#" : Add a comment to the code. no output is generated, visible only to the programmer 
 1. \ : putting backslash where you would like the end of the first line to be indicates you will continue the same command on a new line 
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/useBackslash1.jpg)
 
-Comparison operators
+### Comparison operators
 1. == : checks for "Equal" condition and gives boolean output 
 1. != : checks for "Not equal to" condition and gives boolean output   
-1. >
-1. <
-1. >=
-1. <=
+1. ">"
+1. "<"
+1. ">="
+1. "<="
 
-Logical operators (Boolean operators) 
+### Logical operators (Boolean operators) 
 1. and : checks whether the two statements around it is true. 
 1. or : checks whether at least one of the two statements around it is true 
 1. not : leads to the opposite of the given statement. ex: not True = False 
@@ -90,9 +91,42 @@ When you combine these logical operators in a statement, **precedence is for NOT
 indexing 
 indentation for structuring
  
-identity operators 
+### Identity operators 
 1. is : similar to "==". ex : 5 is 6 compares 5 and 6 and returns False
 1. is not : similar to "!=". ex : 5 is not 6 compares 5 and 6 and returns True
 
-Conditional Statements
+## Conditional Statements
+
+### IF 
+
+syntax : 
+
+**if condition : **
+             **condition code  **   
+* we should use the double equality sign here when we are checking condition 
+* colon will tell the computer what to do if the condition we just wrote has been satisfied 
+* Please remember code within if block should be indented, else error will be thrown 
+
+### IF ELSE
+
+syntax : 
+
+**if condition : **
+             **condition code  **   
+**else : **
+             **else code  **  
+
+### ELIF ELSE
+
+syntax : 
+
+**if condition : **
+             **condition code  1**   
+**elif condition : **
+             **condition code  2**   
+**elif condition : **
+             **condition code  3**   
+----------------------------------
+**else : **
+             **else code  **  
 
