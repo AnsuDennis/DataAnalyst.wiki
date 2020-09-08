@@ -175,5 +175,50 @@ abs() allows you to obtain the absolute value of its argument.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/funcSample4.jpg)
 sum() will calculate the sum of all the elements in a list designated as an argument
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/funcSample5.jpg)
+round() returns the flow of its argument rounded to a specified number of digits after the decimal point.
+pow() return the left operand to the power of right operand
+len() function will tell you how many characters there are in a word. 
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/funcSample6.jpg)
 
+## Sequences 
+
+
+### List 
+
+A list is a type of sequence of data points such as floats integers or strings. 
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/list1.jpg)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/list2.jpg)
+
+### Tuples 
+
+Tuples are another type of data sequences but differently to lists. They are immutable i.e tuples cannot be changed or modified. So you cannot append or delete elements
+
+Tuple is the default sequence type in Python. So if I enlist three values, the computer will perceive the new variable as a tuple 
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/tuples1.jpg)
+
+--difference to b checked 
+tuples are similar to lists but there are some subtle differences we should not overlook. They can be quite useful when dealing with different comma separated values. For example if we have age in years of school as variables as shown below
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/tuples1.jpg)
+Also functions can provide tuples as return values. This is useful because a function which can only return a single value otherwise can produce a tuple holding multiple values.
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/tuples2.jpg)
+
+### Dictionaries 
+
+Dictionaries store data in a key value pair form. 
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/dictionary.jpg)
+
+## Iterations 
+
+Range object is a mere sequence of integers.
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/range.png)
+The stop value is a required input while the start and step values are optional. If not provided the start value will be automatically replaced with a zero and the step value would be assumed to be equal to 1.
+
+### For loops 
+
+syntax 
+
+for i in list: 
+  body of loop 
+
+### While loops
 
