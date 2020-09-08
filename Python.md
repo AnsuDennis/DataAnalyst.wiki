@@ -157,9 +157,23 @@ def function_name (parameters) :
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/funcSample1.png)
 
 return statement says to the machine to return the value of output after the operations executed by the function. Here 12 is returned after the operation. We can return only a single result out of a function. 
-![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/funcSample1.png)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/funcSample2.png)
 
+We can have a function within the function
 
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/funcSample3.jpg)
 
+## Built in functions in Python
  
+When you install Python on your computer you are also installing some of its built in functions. This means you don't need to type their code every time you use them. These functions are already on your computer and can be applied directly.
+
+type() function returns the data type of the parameter
+int(), float() and str() functions transform their arguments in an integer, float and string data type respectively.
+max() returns the highest value from a sequence of numbers.
+min() returns the smallest value from a sequence of numbers.
+abs() allows you to obtain the absolute value of its argument.
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/funcSample4.jpg)
+sum() will calculate the sum of all the elements in a list designated as an argument
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/funcSample5.jpg)
+
 
