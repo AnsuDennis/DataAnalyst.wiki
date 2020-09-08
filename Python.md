@@ -143,3 +143,23 @@ else :
 
         else code   
 
+## Function 
+
+Def at the beginning of the line. It is a keyword to indicate Jupyter that a function is being written. It will automatically change its font color to green.
+
+syntax 
+
+def function_name (parameters) : 
+
+     function body
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/funcSample.png)
+
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/funcSample1.png)
+
+return statement says to the machine to return the value of output after the operations executed by the function. Here 12 is returned after the operation. We can return only a single result out of a function. 
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/python/funcSample1.png)
+
+
+
+ 
+
