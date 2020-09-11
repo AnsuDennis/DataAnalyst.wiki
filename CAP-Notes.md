@@ -2,17 +2,26 @@ analytical solutions go through a lifecycle from
 conception and business justification through data collection, model construction,
 and deployment.
 
-Business Problem (Question) Framing(12-18%)
-Analytics Problem Framing (14%–20%)
-Data (18%–26%)
-Methodology (Approach) Selection (12%–18%)
+# Business Problem (Question) Framing(12-18%)
+
+1. Obtain or receive the problem statement and usability requirements
+2. Identify stakeholders
+3. Determine whether the problem is amenable to an analytics solution
+4. Refine the problem statement and delineate constraints
+5. Define an initial set of business benefits
+6. Obtain stakeholder agreement on the business problem statement
+
+
+# Analytics Problem Framing (14%–20%)
+# Data (18%–26%)
+# Methodology (Approach) Selection (12%–18%)
 
 Without proper data gathering, cleaning, transformation, and loading,
 all you have are nice anecdotes. With reliable data sorted usefully, you can actually
 solve your problem in a meaningful way.
 
 
-data cleaning
+# data cleaning
 
 key part of data cleaning is determining whether the data makes sense. It
 also involves handling null or missing values.There are several possible solutions:
