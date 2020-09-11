@@ -6,6 +6,10 @@ Model Building (13%–19%)
 Deployment (7%–11%)
 Model Life Cycle Management (4%–8%)
 
+Without proper data gathering, cleaning, transformation, and loading,
+all you have are nice anecdotes. With reliable data sorted usefully, you can actually
+solve your problem in a meaningful way.
+
 
 data cleaning
 
@@ -50,4 +54,62 @@ Each dimension is typically ranged into hierarchies, e.g., the geography dimensi
 might be arranged in stores, cities, states and countries. These hierarchies are often
 dynamic, e.g., a firm may redraw its organizational boundaries. In the star schema,
 there is often a single fact table with many dimensional tables surrounding it.
+
+Almost all analytical models can be classified into one of three categories:
+descriptive, predictive, and prescriptive.
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/CAP/analyticalModels.JPG)
+
+Prescriptive methodologies offer solutions that provide specific quantifiable
+answers that can be implemented to solve a problem. For example, a linear
+programming model is a prescriptive model.
+
+Predictive methodologies include any forecasting models such as time-series
+models, for example, moving averages, auto-regression models, etc.The key factor here is to predict future trends and
+possibilities.
+
+Descriptive methodologies are a collection of models that help describe the
+problem situation for further analysis. It can be based on descriptive statistics that
+are conveyed through (1) charts and graphs such as histograms, scatter plots, etc.,
+and (2) numerical presentations such mean, median, mode, variance, standard
+deviations of distributions of data, and cross tabulations.The key factor here is the use of historical data.
+
+The following are the primary factors that an analyst generally considers to select
+an appropriate methodology:
+* Time
+* Accuracy of the model needed
+* Relevance of the methodology and scope of project - If
+a customer is seeking to understand the most influential variables to impact
+other ones, then descriptive models would be the most relevant. Predictive
+methodologies are the most relevant when the purpose of a project is to
+forecast certain behavior. Prescriptive, on the other hand, are most helpful
+when there is a need to pinpoint certain decisions to the level of quantifying
+the variables that enhance the performance under study.
+* Accuracy of the data - Sometimes data level of aggregation and their accuracy
+dictate the pool of methodologies to be used. Very accurate methodologies
+may not be the best way to go when the accuracy of data is low.
+* Data availability and readiness - Sometimes data availability plays a large role
+in the selection process.
+* Staff and resource availability 
+* Methodology popularity - Some methodologies are well known in the market
+and are focused on and sometimes demanded by the customer to be used. It
+is the modeler’s responsibility to use the best approach rather than going with
+what is popular and demanded.
+
+
+A good analyst will have a tool chest with several different tools
+to fit various situations.
+Here are software categories from an analytics point of view as we see it:
+* • Spreadsheet systems
+* • Statistical systems
+* • Optimization systems
+* • Simulation systems
+* • Business intelligence systems
+* • Data management systems
+* ▪▪ Structured data
+* ▪▪ Unstructured data
+* • Data integration systems
+* • Operating systems such as HADOOP
+
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/CAP/comparison.JPG)
+
 
