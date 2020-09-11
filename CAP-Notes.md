@@ -1,3 +1,12 @@
+Business Problem (Question) Framing(12-18%)
+Analytics Problem Framing (14%–20%)
+Data (18%–26%)
+Methodology (Approach) Selection (12%–18%)
+Model Building (13%–19%)
+Deployment (7%–11%)
+Model Life Cycle Management (4%–8%)
+
+
 data cleaning
 
 key part of data cleaning is determining whether the data makes sense. It
