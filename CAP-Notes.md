@@ -1,10 +1,11 @@
+analytical solutions go through a lifecycle from
+conception and business justification through data collection, model construction,
+and deployment.
+
 Business Problem (Question) Framing(12-18%)
 Analytics Problem Framing (14%–20%)
 Data (18%–26%)
 Methodology (Approach) Selection (12%–18%)
-Model Building (13%–19%)
-Deployment (7%–11%)
-Model Life Cycle Management (4%–8%)
 
 Without proper data gathering, cleaning, transformation, and loading,
 all you have are nice anecdotes. With reliable data sorted usefully, you can actually
@@ -112,4 +113,33 @@ Here are software categories from an analytics point of view as we see it:
 
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/CAP/comparison.JPG)
 
+Developed models need to be both verified and validated. The verification step
+refers to making certain that the model is built the way it was designed and meant
+to be.
 
+To help the testing process, it is advisable to divide data into three portions:
+• Building – This portion of data is used to estimate the needed parameters such as slopes in case of regression.
+• Testing – This portion of data is used to test the model (verify) that was it was modeled as it was designed.
+• Validating – This portion of data is used to test that the model behaves closely to the physical behavior being modeled.
+
+
+# Model Building (13%–19%)
+
+Model building is at the heart of any analytical effort; it is the climax of the analytics
+problem framing activities. Good models depend on all previous steps: framing
+the business problem; framing the analytics problem; and acquiring, exploring,
+and scrubbing the data.
+
+Effective model building requires identifying the relevant inputs and selecting the
+model that performs best on holdout or testing data.
+
+## Identify and build effective model structures to help solve the business problem
+## Run and evaluate the models
+## Calibrate models and data*
+## Integrate the models*
+
+
+# Deployment (7%–11%)
+
+
+# Model Life Cycle Management (4%–8%)
