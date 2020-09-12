@@ -179,7 +179,88 @@ opportunity to correct misapprehensions when it is still cheap to do so.
 # Data (18%–26%)
 
 ## 1.Identify and prioritize data needs and resources
+
+Data reduces our uncertainty about the values assigned to variables of interest in the analysis. Analysis typically uses `hard data’, i.e., data that is obtained by scientific observation and measurement (e.g., experimentation). But much of our information is frequently soft, e.g., gleaned from interviews and reflective opinions and preferences. Hence it will be important to convert this soft information into scientific data.
+
+The traditional way in which soft data is converted into hard data is to hypothesize an
+artificial individual whose preferences and beliefs can be completely described
+with hard data. (In economics, this artificial individual is called the `economic man’
+and is viewed as totally rational.). We then determine what hard data would be
+required so that this artificial individual’s behavior coincides with that of the actual
+individual with soft data. We then solve the analytical problem as if our actual
+individual could be described by this artificial individual.
+
+Probably the most successful example of this approach is conjoint measurement
+or analysis which posits that the behavior of the actual individual can be described
+by an artificial individual whose preferences are described by a utility function. To determine the parameters of
+this utility function, individuals are then asked to either specify which, of several
+hypothetical alternatives, they prefer or how they would rank different items in
+order of preferability. The parameters are then calibrated so as to minimize the
+disparity between what the individual actual prefers and what the model predicts
+the individual should prefer. Other methods analogous to conjoint have been developed when uncertainty is
+involved.
+These examples assumed a carefully designed laboratory experiment. Just as a
+physical experiment presumes that the physical environment has been prepared
+to eliminate contaminating influences, so these laboratory experiments must be
+designed to eliminate contaminating influences like ambiguity, reference point
+effects, etc.
+
 ## 2.Identify means of data collection and acquisition
+
+The focus of this stage is on identifying which kinds of data collection will have
+the most favorable impact on the quality of the actions and recommendations
+supported by the analysis. An especially useful tool for doing this analysis is the
+decision tree.
+
+The final consideration is cost. Since analysts often collect information from the
+client’s subject matter experts, it is important to treat the time of these subject
+matter experts as precious. If they feel their time is being wasted, then they will
+complain to the client who will eventually begin to wonder about the value of
+doing your analysis. There are many cases in which an organization chooses a
+flawed heuristic over a more sophisticated procedure just because the flawed
+heuristic seems to require less painful information collection.
+There are also privacy issues. Invasion of privacy can lead to a loss of customer good
+will and, in some cases, legal repercussions. And if we are gathering information
+that is potentially proprietary intellectual property issues become paramount. The
+fact that information technology has made it easier to collect information does not
+mean that information collection is costless.
+
+Once you identify the variables on which you should collect data, the next step is
+collecting that data. Data collection is analogous to asking certain subjects certain
+close-ended questions under certain circumstances. Hence there are five steps
+involved in data collection:
+1. Determining how to identify subjects (the sample design)
+2. Determining how many subjects to identify (the sampling plan)
+3. Determining the questions to be asked
+4. Determining the possible answers to the question (the granularity of the experiment)
+5. Determining a control group
+
+### 1. Determining how to identify subjects (the sample design)
+The population of subjects that could be recruited should be identified. It is
+common to require random sampling, i.e., to conduct sampling so as to give
+each subject an equal chance of being part of the sample.
+
+### 2. Determining how many subjects to identify (the sampling plan)
+How many individuals should be sampled? This is typically determined by the
+existing amount of uncertainty in the quantity of interest, how much that uncertainty
+needs to be reduced to facilitate the making of a decision and the degree to
+which an individual’s responses is contaminated with random error. A simple rule
+of thumb is that quadrupling the number of individuals sampled reduces the
+uncertainty by half.
+
+### 3. Determining the questions to be asked and 4. Determining the possible answers to the question (the granularity of the experiment)
+A key issue in designing the experiment is determined the nature of the variable
+being assessed.Is the variable categorical - nominal or ordinal, numeric - interval. Questions must be designed with care.
+* One can ask YES/NO questions or multiple-choice questions for nominal scales.
+* A second approach, semantic differential, has the form allowing ordinal response.
+* A third approach, rank-order, asks individuals to rate various factors in order of importance.
+* A fourth approach is the simple multiple-choice question.
+
+### 5. Determining a control group
+Measurements are typically only meaningful if there is reference to some kind of
+underlying standard. Thus in extensive measurement, there is some base unit of
+measure.
+
 ## 3.Determine how and why to harmonize, rescale, clean and share data
 ## 4.Identify ways of discovering relationships in the data
 ## 5.Determine the documentation and reporting of findings
