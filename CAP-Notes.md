@@ -59,14 +59,132 @@ With the problem statement refined and the initial business benefits determined,
 
 # Analytics Problem Framing (14%–20%)
 
+Faithful translation of the business problem statement into an analytics problem statement requires understanding the business case for solving this particular problem
+
+Framing the business case as an actionable analytics problem by:
+*  Defining the key input and output drivers
+*  Surfacing and understanding individual and organizational assumptions
+*  Assigning goals to each sub-group affected by the problem
+Full and frank review of the approach with the business stakeholders and the analysts to ensure that the problem can be attacked as planned and that a
+successful attack will yield the desired business result.
+
 ## 1.Reformulate a problem statement as an analytics problem
 
+Your business and operational stakeholders likely could not care less about **how** you and your team are going to solve their problem. They just want it to be solved reliably and deliver the results.The first step is to decode the business problem statement to get to the analytics problem. In simple terms, you are translating the “what” of the business problem into the “how” of
+the analytics problem.
+1.  What result do we want?
+1.  Who will act?
+1.  What will they do?
+1.  What will change in the organization as a result of the new information
+generated?
+One formal method of decomposition is quality function deployment (QFD). This is a rigorous process that
+maps the translation of requirements from one level to the next, e.g., from the
+business level to the first analytics level, from the first analytics level to the second
+level, etc.
+
+Kano’s requirements model distinguishes between unexpected
+customer delights, known customer requirements, and customer must-haves that
+are not explicitly stated.
+Often there are business or
+operational requirements that
+are taken for granted by those
+stakeholders that if not surfaced will
+result in customer dissatisfaction,
+particularly items that come
+under the heading of “that’s
+the way we always do things.”
+stakeholders tend to focus on the “normal requirements,” not the “expected requirements.”. As the analytics professional
+charged with translating business requirements into the problem statement, you
+really need to probe to make sure that you have the entire appropriate context as
+well, including the expected requirements.
+<image>
+
 ## 2.Develop a proposed set of drivers and relationships to inputs
+
+Your input/output functions are strongly related
+to your assumptions about what is important about this problem as well as the key
+metrics by which you’ll measure the organizational response to the problem.Once you have these inputs and a general sense of their predicted effects, you
+have a choice of how to communicate them to the team at large. A simple table is one approach. A black box sketch is another approach.
+How you do it isn’t nearly as important as doing it in a way that the people you’re
+working with will understand.<iamge>
+
+The idea here is to make
+the inputs visible and start getting agreement among the team on the direction
+and scale of the relationships to bound the problem and to create the related
+hypotheses that you’ll use later to attack the data. A point you’ll want to emphasize
+to the team is that these are preliminary assumptions and while your best estimate
+is needed, it is still just an estimate and is subject to change depending on what
+reality turns out to be. The danger we’re trying to avoid here is what Kahneman
+calls “anchoring.” People have a tendency to hang on to views that they’ve seen
+and held before, even if they are incorrect. Reminding them that these are initial
+and preliminary, rather than finalized views, helps mitigate the anchoring effect.
+
 ## 3.State the set of assumptions related to the problem
+
+This is where you set the boundaries of the problem. As you look at your input
+drivers, each likely has one or more assumptions embedded in it that needs to be
+surfaced and listed. Additionally, some complexities can be trimmed away if their
+presumed effect on the answer is less than the effort required to handle them. Common practice assumptions in your
+organization also need to be listed and questioned regularly to ensure that they
+are either still valid or that the problem statement needs to change to incorporate
+changes to them.
+
 ## 4.Define key metrics of success
+
+“what is measured, improves”. This ties directly to the business
+problem statement, but goes down one level further to the items that comprise the
+key success metric.For example, if the business problem is that the organization
+wants to increase return on sales from 10% to 12%, you might decompose that a
+few different ways.
+* One way is to give each business group that goal, or even to
+give each group the objective of reaching 13%, figuring that some won’t make it
+and on average we’ll be okay
+* Another way is to look at your value chain and give
+each group a target: cost of goods reduction of five percentage points, general
+and administrative reduction of three percentage points, etc.
+
+These metrics need
+to be negotiated, published, committed to, and tracked so that your team knows
+where you are and what to do next. You 
+have to make sure that all facets of the business problem are incorporated in the
+metrics. After all, if you don’t say how something will be measured, you don’t know
+how you’re doing, and you can’t succeed.
+
 ## 5.Obtain stakeholder agreement on the approach
 
+You contact business stakeholders to walk them through your assumptions
+and approach and what the final answer will look like to be sure that you really are
+answering the business problem.Whether in the form of a formal presentation,
+you want your assumptions acknowledged along with the reframing you did from
+the business problem, and the key metrics you will be using to mark progress
+toward the solution.
+
+But just as importantly, you
+must also have an agreement with the people executing the analytics work that
+your methods and hypotheses are workable in the time and budget allotted to get
+the work done.
+
+The output of this stakeholder agreement will vary by organization, but should
+include the budget, timeline, interim milestones (if any), goals, and any known
+effort that is excluded as out of scope. The key is to get all the pieces we’ve
+noted in this chapter verbally discussed, documented, and visibly agreed to by
+all parties.
+Translation
+of problems from the business domain to the analytics domain, or truly from any given domain to another domain, requires that all parties agree to definitions
+and terms, which really does require full and frank discussion. Otherwise, errors
+will creep in and what was delivered will miss critical unstated requirements. If
+you allow your project to rely on written communication only, you’ve missed the
+opportunity to correct misapprehensions when it is still cheap to do so.
+
 # Data (18%–26%)
+
+## 1.Identify and prioritize data needs and resources
+## 2.Identify means of data collection and acquisition
+## 3.Determine how and why to harmonize, rescale, clean and share data
+## 4.Identify ways of discovering relationships in the data
+## 5.Determine the documentation and reporting of findings
+## 6.Use data analysis results to refine business and analytics problem statements
+
 # Methodology (Approach) Selection (12%–18%)
 
 Without proper data gathering, cleaning, transformation, and loading,
