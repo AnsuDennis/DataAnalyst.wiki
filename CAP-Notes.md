@@ -282,44 +282,80 @@ analysis, it will be important to transition the database to reflect the data so
 which these new clients consider important. This requirement is called traceability
 and typically requires careful documentation.
 
+Another increasingly important issue in using existing data sources is privacy.
+
 ## 3.Determine how and why to harmonize, rescale, clean and share data
-## 4.Identify ways of discovering relationships in the data
-## 5.Determine the documentation and reporting of findings
-## 6.Use data analysis results to refine business and analytics problem statements
 
-# Methodology (Approach) Selection (12%–18%)
-
-Without proper data gathering, cleaning, transformation, and loading,
-all you have are nice anecdotes. With reliable data sorted usefully, you can actually
-solve your problem in a meaningful way.
-
-
-# data cleaning
+Data cleaning is important and includes:
+1. Identifying the range of valid responses for each question and labeling the data field
+1. Identifying invalid data responses (e.g., where letters are used where numbers are required)
+1. Identifying inconsistent data encodings (e.g., different abbreviations might be used for state)
+1. Identifying suspicious data responses (e.g., when physically questionable numbers are put in for a response) Are there outliers that don’t seem to  make sense?
+1. Identify suspicious distribution of values (e.g., when one finds that 99% of the respondents in a survey of poor neighborhoods have incomes of more than a million dollars.)
+Descriptive statistics can be very helpful in
+identifying suspicious distributions. For example, histograms specify the
+frequency with which various data response are used. Box and Whisker
+charts as well as stem and leaf plots provide compact descriptions of the
+variation in the data within a field and help identify outliers. Scatterplots
+show how the value of one set of variables depends on another. Summary
+statistics like the mean, median, upper and lower fractiles can also be
+useful
+1. Identify suspicious interrelationships between fields. We first identify
+whether there is any correlation between data fields—possibly using factor
+analysis or principle component analysis.
 
 key part of data cleaning is determining whether the data makes sense. It
-also involves handling null or missing values.There are several possible solutions:
+also involves handling null or missing values. There are several possible solutions:
+1. Deletion: Dropping the observation containing the missing value
+1. Deletion when necessary: Not using the observation in analyses requiring a valid response for the missing item. This approach means that one might have a sample of 1000 people for one kind of analysis and a sample of 950 people for a second kind of analysis.
+1. Imputing a value: In other words, we use regression to attempt to predict what the answer to this question would have been—based on the answers the subject gave to other questions.
+1. Randomly imputing a value: The problem with imputing a value is that it pretends that we do know the value that the subject filled it for this question. Thus understates our uncertainty about the value (and thus overstates our sample size) which can lead to biases in the analysis. Random imputation in theory reruns the analysis for all possible responses the subject might have given to the question, weighted by the regression-based probability of the subjective giving that response. Efficient algorithms have been developed for doing multiple imputation.
 
-* Deletion: Dropping the observation containing the missing value
-* Deletion when necessary: Not using the observation in analyses requiring a valid response for the missing item.
-* Imputing a value: Imputation simply means replacing the missing values with an estimate, then analyzing the full data set as if the imputed values were actual observed values. 
-* Randomly imputing a value: Random imputation
-in theory reruns the analysis for all possible responses the subject might
-have given to the question, weighted by the regression-based probability
-of the subjective giving that response. Efficient algorithms have been
-developed for doing multiple imputation.
+It is important to determine whether important observations (e.g., observations
+from a specific group of sub-users) is missing.A field should be created with the data of each observation (a date stamp.) A field
+should also be created identifying the data source from which this information
+is collection.
+
+While the individual responses come from different data sources, they need
+to be placed into a common database (which typically is organized into rows
+representing observations and columns representing observed characteristics of
+that observation). This requires that all of the data be summarized at a common
+level of granularity.
+
+Because different datasets are typically generated with different data architectures
+and different programming languages, these languages may use different
+standards for encoding information. Thus missing values can be represented by
+spaces, the words NA, the words Not/Available, etc.
+
+Before loading the database, it is useful to assess whether certain fields have the
+same value across all datasets. If this is the case, then it may be worth deleting
+those fields.
+The data is then loaded into the common database. Information is typically
+normalized so that any given item of information only occurs in the database
+exactly once. This is the place to do some final checks on the quality of the data:
+* 1. Completeness: Are all the fields of the data complete?
+* 2. Correctness: Is the data accurate?
+* 3. Consistency: Is the data provided under a given field and for a given concept consistent with the definition of that field and concept?
+* 4. Currency: Is the data obsolete?
+* 5. Collaborative: Is the data based on one opinion or on a consensus of experts in the relative area?
+* 6. Confidential: Is the data secure from unauthorized use by individuals other than the decision maker?
+* 7. Clarity: Is the data legible and comprehensible?
+* 8. Common Format: Is the data in a format easily used in the application for which it is intended?
+* 9. Convenient: Can the data be conveniently and quickly accessed by the intended user in a time-frame that allows for it to be effectively used?
+* 10. Cost-effective: Is the cost of collecting and using the data commensurate with its value?
 
 The term data warehouse is generally used to describe:
-1. A staging area, i.e, the operational data sets from which the information is extracted
-2. Data integration which is the centralized source where the data is conveniently stored
-3. Access layers, i.e., multiple OLAP (on-line analytical processing) data marts which store the data in a form which will be easy for the analysis to retrieve
+* 1. A staging area, i.e, the operational data sets from which the information is extracted
+* 2. Data integration which is the centralized source where the data is conveniently stored
+* 3. Access layers, i.e., multiple OLAP (on-line analytical processing) data marts which store the data in a form which will be easy for the analysis to retrieve
 
 The data mart is organized along a single point of view (e.g., time, product type,
 geography) for efficient data retrieval. It allows analysts to
-1. slice data, i.e., filtering data by picking a specific subset of the data-cube and choosing a single value for one of its dimensions;
-2. dice data, i.e., grouping data by picking specific values for multiple dimensions;
-3. drill-down/up, i.e., allow the user to navigate from the most summarized (high-level) to the most detailed (drill-down);
-4. roll-up, i.e., summarize the data along a dimension (e.g., computing totals or using some other formula);
-5. pivot, i.e., interchange rows and columns (`rotate the cube’).
+* 1. slice data, i.e., filtering data by picking a specific subset of the data-cube and choosing a single value for one of its dimensions;
+* 2. dice data, i.e., grouping data by picking specific values for multiple dimensions;
+* 3. drill-down/up, i.e., allow the user to navigate from the most summarized (high-level) to the most detailed (drill-down);
+* 4. roll-up, i.e., summarize the data along a dimension (e.g., computing totals or using some other formula);
+* 5. pivot, i.e., interchange rows and columns (`rotate the cube’).
 
 Fact tables are used to record measurements or metrics for specific events at a
 fairly granular level of detail. Transaction fact details record facts about specific
@@ -403,6 +439,18 @@ To help the testing process, it is advisable to divide data into three portions:
 • Building – This portion of data is used to estimate the needed parameters such as slopes in case of regression.
 • Testing – This portion of data is used to test the model (verify) that was it was modeled as it was designed.
 • Validating – This portion of data is used to test that the model behaves closely to the physical behavior being modeled.
+
+## 4.Identify ways of discovering relationships in the data
+## 5.Determine the documentation and reporting of findings
+## 6.Use data analysis results to refine business and analytics problem statements
+
+# Methodology (Approach) Selection (12%–18%)
+
+Without proper data gathering, cleaning, transformation, and loading,
+all you have are nice anecdotes. With reliable data sorted usefully, you can actually
+solve your problem in a meaningful way.
+
+
 
 
 # Model Building (13%–19%)
