@@ -1,18 +1,71 @@
-analytical solutions go through a lifecycle from
-conception and business justification through data collection, model construction,
-and deployment.
+
 
 # Business Problem (Question) Framing(12-18%)
 
-1. Obtain or receive the problem statement and usability requirements
-2. Identify stakeholders
-3. Determine whether the problem is amenable to an analytics solution
-4. Refine the problem statement and delineate constraints
-5. Define an initial set of business benefits
-6. Obtain stakeholder agreement on the business problem statement
+Although business problem framing is not the analytical heart of an analytics project, it is probably the most important because it sets the expectations and limitations of the project.
 
+## 1. Receive and refine the problem statement
+
+A business problem statement generally starts by describing a business opportunity or threat, or an issue in broad terms. Clients will tend to report what they are experiencing as problems using their own language and key terms. One popular way to frame a business opportunity or problem is to obtain reliable information on the five W’s: who, what, where, when, and why.
+
+* Who: are the stakeholders who satisfy one or more of the following with respect to the project: funding, using, creating, or affected by the project’s outcome.
+* What: problem/function is the project meant to solve/perform?
+* Where: does the problem occur? Or where does the function need to be performed? Are the physical and spatial characteristics articulated?
+* When: does the problem occur, or function need to be performed? When does the project need to be completed?
+* Why: does the problem occur, or function need to occur?
+
+## 2. Identify stakeholders
+
+Stakeholders are anyone affected by the project, not just those in the initial meetings, and they may have different levels of input or involvement during the project. A stakeholder analysis helps identify the following:
+*  The interests of all stakeholders, who may affect or be affected by the project, along with their constraints.
+*  Potential issues that could disrupt the project.
+*  Key people for information distribution during execution phase.
+*  Groups that should be encouraged to participate in different stages of the project.
+*  Communication planning and stakeholder management strategies during the project planning phase.
+*  Ways to reduce potential negative impacts and manage negative stakeholders.
+
+## 3. Determine whether the problem is amenable to an analytics solution
+
+Before more time and money is spent on solving the problem, it is time to figure
+out if this problem is likely to have an analytics solution. First of all, does the answer
+and the change process to get there lie within the organization’s control? Second,
+does the requisite data exist or can it be obtained? Third, can the likely problem be
+solved and/or modeled? Last, but perhaps most importantly, can the organization
+accept and deploy the answer?
+
+The problem may not be amenable to an analytics
+solution because of the characteristics of the problem or the limitations of the
+analytic tools/methods available. The problem statement could be reassessed to
+make it amenable to the available analytic tools/methods, or if this is not possible,
+the project deemed not feasible.
+
+## 4. Refine the problem statement and delineate constraints
+
+After the initial analysis, it may be necessary to refine the problem statement to
+make it more accurate, more appropriate to the stakeholders, or more amenable to
+available analytic tools/methods. As part of this process, it will become necessary
+to define what constraints the project will operate under. These constraints could
+be analytical, financial, or political in nature.
+
+In some case the problem may need to be restated with fewer constraints and/or a less complex objective function. This may cause the problem statement to be updated to make sure that the approach will satisfy - just to name a few of the potential constraints - desired accuracy and repeatability, program cost, timeframe, and number of stakeholders impacted, either positively or negatively.
+
+## 5. Define an initial set of business benefits
+
+With the problem statement set, it is now possible to define the initial set of business benefits. These benefits may be determined quantitatively or qualitatively. If quantitative, it may be financial (e.g., net present value) or contractual (e.g., service level agreements). This is also known as the business case. At this stage, the problem is a business problem and the objectives are business objectives.
+
+## 6. Obtain stakeholder agreement on the business problem statement
+
+With the problem statement refined and the initial business benefits determined, it is necessary to obtain stakeholder agreement before proceeding further with the project.It may be necessary to repeat this cycle several times. At the end of this process, you will have agreement on the project’s objectives, initial approach, and resources to get there.
 
 # Analytics Problem Framing (14%–20%)
+
+## 1.Reformulate a problem statement as an analytics problem
+
+## 2.Develop a proposed set of drivers and relationships to inputs
+## 3.State the set of assumptions related to the problem
+## 4.Define key metrics of success
+## 5.Obtain stakeholder agreement on the approach
+
 # Data (18%–26%)
 # Methodology (Approach) Selection (12%–18%)
 
