@@ -259,7 +259,28 @@ being assessed.Is the variable categorical - nominal or ordinal, numeric - inter
 ### 5. Determining a control group
 Measurements are typically only meaningful if there is reference to some kind of
 underlying standard. Thus in extensive measurement, there is some base unit of
-measure.
+measure. The score of an item is the number of multiples this basic unit required
+to create an object that is comparable to the item of interest. By for many nonphysical
+cases, there is no meaningful unit of measurement. In these cases, one
+creates a benchmark group of units, some smaller than the item of interest and
+some larger. The score of an item is the proportion of items in a benchmark group
+which the item outranks. When the item is an uncertain quantity, the score of an
+item is the probability of the item outranking a randomly chosen item from the
+benchmark group. This benchmark group is commonly referred to as a control with
+the item’s score being called its effect size.
+
+While some data needs to be created and collected, some data already exists. The
+purpose of extraction is to collect all this data from the many sources in which it
+appears so that it can eventually be loaded into a common database. In extracting
+this data, it is critical to know the data source from which each data element was
+taken, i.e., the data must be traceable to its source.
+
+If the results of an analysis
+depend critically on the data element, then understanding the validity of this data
+element becomes critical. In addition, if there is some change in the clients for the
+analysis, it will be important to transition the database to reflect the data sources
+which these new clients consider important. This requirement is called traceability
+and typically requires careful documentation.
 
 ## 3.Determine how and why to harmonize, rescale, clean and share data
 ## 4.Identify ways of discovering relationships in the data
