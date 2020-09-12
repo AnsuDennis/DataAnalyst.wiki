@@ -454,12 +454,40 @@ descriptive, predictive, and prescriptive.
 
 Prescriptive methodologies offer solutions that provide specific quantifiable
 answers that can be implemented to solve a problem. For example, a linear
-programming model is a prescriptive model.
-
+programming model is a prescriptive model.The key factor here is to provide new ways to improve certain types of
+performance as agreed upon with the customer and documented in the business
+and analytics problem statements. Some examples of prescriptive techniques are:
+* • Optimization
+* ▪▪ Linear programming
+* ▪▪ Integer programming
+* ▪▪ Nonlinear programming
+* ▪▪ Mixed integer programming
+* ▪▪ Network optimization
+* ▪▪ Dynamic programming
+* ▪▪ Metaheuristics
+* • Simulation-Optimization
+* • Stochastic Optimization
 Predictive methodologies include any forecasting models such as time-series
 models, for example, moving averages, auto-regression models, etc.The key factor here is to predict future trends and
 possibilities.
-
+Some examples of predictive techniques are:
+* • Simulation
+* ▪▪ Discrete event
+* ▪▪ Monte Carlo
+* ▪▪ Agent-based modeling
+* • Regression
+* ▪▪ Logistic
+* ▪▪ Linear
+* ▪▪ Step-wise
+* • Statistical Inferences
+* ▪▪ Confidence intervals
+* ▪▪ Hypothesis testing
+* ▪▪ Analysis of variance
+* ▪▪ Design of experiments
+* • Classification
+* • Clustering
+* • Artificial Intelligence (AI)
+* • Game Theory
 Descriptive methodologies are a collection of models that help describe the
 problem situation for further analysis. It can be based on descriptive statistics that
 are conveyed through (1) charts and graphs such as histograms, scatter plots, etc.,
@@ -471,7 +499,9 @@ deviations of distributions of data, and cross tabulations.The key factor here i
 The following are the primary factors that an analyst generally considers to select
 an appropriate methodology:
 * Time
-* Accuracy of the model needed
+* Accuracy of the model needed - Some models (and their level of aggregation)
+influence the accuracy of the results. If available data are not accurate, using a very accurate
+model may be a waste of time.
 * Relevance of the methodology and scope of project - If
 a customer is seeking to understand the most influential variables to impact
 other ones, then descriptive models would be the most relevant. Predictive
@@ -484,12 +514,81 @@ dictate the pool of methodologies to be used. Very accurate methodologies
 may not be the best way to go when the accuracy of data is low.
 * Data availability and readiness - Sometimes data availability plays a large role
 in the selection process.
-* Staff and resource availability 
+* Staff and resource availability - A staff of statisticians may focus on the use of statistics in their
+services; and a staff of operations research professionals may focus on the field
+of simulation and optimization in their services. A collaborative and diverse
+team is the best way to get around such challenges. 
 * Methodology popularity - Some methodologies are well known in the market
 and are focused on and sometimes demanded by the customer to be used. It
 is the modeler’s responsibility to use the best approach rather than going with
 what is popular and demanded.
 
+### Some commonly used methods/models
+
+Here are a few types of analytics methodologies that modeler can
+choose to solve a problem: 
+
+* • Discrete event simulation. A simulation methodology that has the following characteristics:
+* * ▪▪ Often used to understand bottleneck(s) in systems
+* * ▪▪ Handles cases that cannot be handled by queuing theory
+* * ▪▪ Often used for multistage processes modeling with variations in their arrivals and service time and utilizing shared resources to perform multiple operations
+* • Queuing model. Designed to identify the most efficient pathway to solution; i.e., at a bank it might identify the number of tellers needed to satisfy customers in a particular time frame such as no more than 10 minutes waiting in a queue.
+* • Monte Carlo simulation. Characteristics include:
+* *  ▪▪ Queuing modeling is not needed
+* * ▪▪ Used primarily to estimate dependent variable randomness out of a set of independent variable randomness. This is especially necessary when distributions of the input variables are not necessarily normally distributed and the relationship to estimate the dependent variable is not simple (e.g. additive)
+* • Agent-based modeling (ABM). A system modeled (simulated) as a collection of autonomous decision-making entities called agents that are used to discover emergent behavior that is hard to predict without simulating it.
+* • System dynamics (SD). A simulation approach used to understanding the interactions of a complex system over time.
+* • Game theory. Study of strategic decision-making processes through competition and collaboration.
+* • Probabilities. The likelihood of a particular event occurring expressed as a percentage to make decisions under chosen risk or tolerance. Bayesian  and conditional probabilities are widely used in analytics.
+* • Economic analysis. Evaluation often used to guide the optimal allocation of scarce resources:
+* * ▪▪ IRR (internal rate of return)–discounted rate used in capital budgeting to compare returns on investment opportunities
+* * ▪▪ NPV (net present value)–difference between present value of incomeversus outgo
+* * ▪▪ FV (future value)–value of a future event or item based on current value that is adjusted by some standard amount, i.e., expected inflation
+* * ▪▪ Payback period–period of time after which an expenditure is fully amortized and income begins to accrue in excess of expenses
+* • Regression. A class of statistical methodologies used to map dependent variables with independent variables and understand the significance between the variables and their correlations with one another.
+* * ▪▪ Linear regression–compares the relationship between a dependent variable and one or more explanatory variables. The variables here are linear; however nonlinear functions can be explored here by scaling input data.
+* * ▪▪ Stepwise regression–method of model building that successively adds or deletes variables based on performance.
+* * ▪▪ Logistic regression–may also be called logit analysis, is a regression analysis often used to predict the outcome of categorical variables.
+* • Statistical inferences:
+* * ▪▪ Confidence intervals
+* * ▪▪ Hypothesis testing
+* • Design of experiments
+* • Analysis of variance (ANOVA)
+* • Principal component analysis (PCA). Can be used to reduce data dimensionality.
+* • Data mining
+* • Forecasting
+* • Artificial intelligence:
+* * ▪▪ Artificial neural networks
+* * ▪▪ Fuzzy logic
+* * ▪▪ Expert systems
+* • Decision trees
+* • Optimization
+* * ▪▪ Linear programming
+* * ▪▪ Integer programming
+* * ▪▪ Mixed integer programming
+* * ▪▪ Combinatorial optimization
+* * ▪▪ Nonlinear programming
+* * ▪▪ Constraint programming
+* * ▪▪ Response surface methodology (RSM)
+* * ▪▪ Metaheuristics
+* * ▪▪ Greedy heuristics
+* • Markov chain
+* • Revenue management (yield management)
+
+Different methodologies target problems at different levels. For example, using
+value stream mapping requires more aggregate data compared to a discrete-event
+simulation model. A problem can be solved at different levels of aggregation. The lower
+the level of aggregation, the more accurate and descriptive the model will be of
+the real-life scenario; however, it will be harder to validate and will certainly be
+more prone to mistakes. On the other hand, a higher level of aggregation usually
+provides faster results that are easier to understand. The general rule of thumb is
+to model at the highest level of aggregation possible that will ensure a satisfactory
+level of accuracy within the time permitted.Even if you have all the time in the world, the knowledge of all methodologies, and
+availability and accuracy of the needed data, it is highly desirable and advisable
+to run scenarios on the “back of an envelope”–often referred to as quick and
+dirty (Q-n-D). That approach may provide the high level understanding needed
+to make a decision quickly to go with certain strategies and/or orient the applied
+methodology accordingly.
 
 A good analyst will have a tool chest with several different tools
 to fit various situations.
@@ -507,10 +606,13 @@ Here are software categories from an analytics point of view as we see it:
 
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/CAP/comparison.JPG)
 
-## 3. Test approaches (methods)*
+## 3. Model Test approaches (methods)*
 Developed models need to be both verified and validated. The verification step
 refers to making certain that the model is built the way it was designed and meant
-to be.
+to be.The validation step refers to making certain that the model is representing
+real life to a certain level of accuracy. If the modeler realizes that validation
+and verification are unachievable, then the modeler needs to consider other
+approaches.
 
 To help the testing process, it is advisable to divide data into three portions:
 • Building – This portion of data is used to estimate the needed parameters such as slopes in case of regression.
@@ -551,7 +653,7 @@ Sigma’s define, measure, analyze, improve, control (DMAIC) methodology include
 some of the same concepts, especially in the sections on proposed solution,
 piloted solution, and sustained solution.
 
-1. Perform business validation of the model
+## 1. Perform business validation of the model
 
 For organizations to accept the
 results of the process, those results must be integral and acknowledged as having
@@ -564,8 +666,8 @@ questions that stakeholders have, not just telling them all about how your model
 the best thing since sliced bread. It is also important to communicate the sensitivity
 of the model to key assumptions and conditions.
 
-1. Deliver report with findings; or Objective 
-1. Create model, usability, and system requirements for production
+## 1. Deliver report with findings; or Objective 
+## 1. Create model, usability, and system requirements for production
 
 The
 main thing is that the report needs to have a clear message. Either recommend a
@@ -584,7 +686,7 @@ uncover patterns that are easily missed in tables. Always consider good graphica
 practice.
 
 1. Deliver production model/system*
-1. Support deployment
+## 1. Support deployment
 
 Two key items to consider as a model becomes the basis for an organization taking
 action are:
