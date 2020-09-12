@@ -374,6 +374,54 @@ might be arranged in stores, cities, states and countries. These hierarchies are
 dynamic, e.g., a firm may redraw its organizational boundaries. In the star schema,
 there is often a single fact table with many dimensional tables surrounding it.
 
+## 4.Identify ways of discovering relationships in the data
+
+The many ways of understanding data can be organized into nine steps. The
+following list from Booz-Allen-Hamilton’ s The Field Guide to Data Science
+describes some of the techniques which can be useful in implementing each of
+these steps:
+1. Filtering
+* Filtering can involve using relational algebra projection and selection to add or remove data based on its value.
+* Filtering usually involves outlier removal, exponential smoothing and the use of either Gaussian or median filters.
+1. Filling in missing data with imputation:
+* a. If other observations in the dataset can be used, then values for missing data can be generated using random sampling or Monte Carlo Markov Chain methods.
+* b. To avoid using other observations, imputation can be done using the mean, regression models or statistical distributions based on existing observations.
+1. Reducing the number of dimensions in the data:
+* a. Principle component analysis or factor analysis can help determine whether there is correlation across different dimensions in the data.
+* b. For unstructured text data, term frequency-inverse document frequency identifies the importance of a word in some document in a collection by comparing the frequency with which the word appears in the document to the frequency with which the word appears in the collection to which the document belongs.
+* c. When data has a variable number of features, feature hashing is an efficient method for creating a fixed number of features which form the indices of an array.
+* d. Sensitivity analysis and wrapper methods are typically essential when you don’t know which features of your data are important. Wrapper methods, unlike sensitivity analysis, typically involving identifying a set of features on a small sample and then testing that set on a holdout sample.
+* e. Finally self-organizing maps and Bayes nets are helpful in understanding the probability distribution of the data.
+1. Extracting features
+* a. Duplicate data elements must be corrected with de-duplication methods.
+* b. Normalization is required to ensure your data stays within common ranges. This prevents the scales in which data was collected from obscuring the interpretation and analysis of that data.
+* c. Format conversion is typically required when data is in binary format.
+* d. Fast Fourier Transforms and Discrete wavelet transforms are used for frequency data.
+* e. Coordinate transformations are used for geometric data defined over Euclidean.
+1. Collecting and summarizing data
+* a. Basic statistics (raw counts, means, medians, standard deviations, ranges) are helpful in summarizing data.
+* b. Box plots, scatter plots, box and whisker plots provide compact representations of how data is distributed. But when the data can be reasonably described by parametric distributions, distribution fitting are even more efficient ways of summarizing data.
+* c. `Baseball card’ aggregation is an effective way of summarizing all the information available on an entity.
+1. Adding new information to the data
+* a. Annotation is recommended for tracking source information and other user-defined parameters.
+* b. Relational algebra rename and feature addition (e.g., geography, technology, weather) can be helpful in processing certain data fields together or in using one field to compute the value of another.
+1. Segmenting the data to find natural groupings
+* a. Connectivity-Based methods: Hierarchical clustering generates an ordered set of clusters with variable precision.
+* b. Centroid–Based methods: When the number of clusters is known, k-means is a popular technique. When the number is unknown, x-means is a useful extension of k-means that both creates clusters and searches for the optimal number of clusters. Canopy clustering is an alternate way of enhancing k-means when the number of clusters is unknown.
+* c. Distribution-based methods: Gaussian mixture models, which typically used the expectation-maximization (EM) algorithm, are appropriate if you want any data element’s membership in a segment to be `soft.’
+* d. Density-based methods: For non-elliptical clusters, fractal and DB scan are useful.
+* e. Graph-Based methods: Such methods, often based on constructing cliques and semi-cliques, are useful when you only have knowledge of how one item is connected to another.
+* f. For text data, topic modeling allows for segmentation of the data
+1. Determining which variables are important 
+* a. When the structure of the data is unknown, tree-based methods are helpful.
+* b. If statistical measures of importance are needed, generalized linear models are appropriate. But if statistical measures of importance are not needed, regression with shrinkage (e.g., LASSO, elastic net) and stepwise regression may be preferable.
+1. Classifying data into existing groups
+* a. If you are unsure of feature importance, neutral nets and random forests are helpful. But if you require a highly transparent model, decision trees (e.g., CART, CHAID) can be preferable.
+* b. When the number of data dimensions is less than twenty, k nearest neighbor methods often work. But if you have a large dataset with an unknown classification signal, naïve Bayes may be preferable.
+* c. Hidden Markov models are useful in estimating an unobservable state based on observable values.
+
+
+## 5.Determine the documentation and reporting of findings
 Almost all analytical models can be classified into one of three categories:
 descriptive, predictive, and prescriptive.
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/CAP/analyticalModels.JPG)
@@ -440,8 +488,6 @@ To help the testing process, it is advisable to divide data into three portions:
 • Testing – This portion of data is used to test the model (verify) that was it was modeled as it was designed.
 • Validating – This portion of data is used to test that the model behaves closely to the physical behavior being modeled.
 
-## 4.Identify ways of discovering relationships in the data
-## 5.Determine the documentation and reporting of findings
 ## 6.Use data analysis results to refine business and analytics problem statements
 
 # Methodology (Approach) Selection (12%–18%)
