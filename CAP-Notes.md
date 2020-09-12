@@ -97,7 +97,7 @@ stakeholders tend to focus on the “normal requirements,” not the “expected
 charged with translating business requirements into the problem statement, you
 really need to probe to make sure that you have the entire appropriate context as
 well, including the expected requirements.
-<image>
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/CAP/KanosRequirementModel.JPG)
 
 ## 2.Develop a proposed set of drivers and relationships to inputs
 
@@ -106,7 +106,8 @@ to your assumptions about what is important about this problem as well as the ke
 metrics by which you’ll measure the organizational response to the problem.Once you have these inputs and a general sense of their predicted effects, you
 have a choice of how to communicate them to the team at large. A simple table is one approach. A black box sketch is another approach.
 How you do it isn’t nearly as important as doing it in a way that the people you’re
-working with will understand.<iamge>
+working with will understand.![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/CAP/blackBox.JPG)
+![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/CAP/inputTable.JPG)
 
 The idea here is to make
 the inputs visible and start getting agreement among the team on the direction
