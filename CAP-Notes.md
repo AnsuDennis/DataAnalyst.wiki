@@ -800,10 +800,28 @@ departments involved and the governance process that will be used to iron out
 differences and make decisions.
 
 ## 1. Document initial structure
+
+For the model to be trusted it
+has to be repeatable, and that means writing down what you and your team did
+and how you did it.
+Documentation should include at least the following:
+* • Key assumptions made about the business context and analytics problem
+* • Data sources and data schema
+* • Methods used to clean and harmonize the data
+* • Model approach and model review artifacts
+* • Documentation for any software code written
+* • Recommendations for future improvements to the model
+
 ## 2. Track model quality
 
 Evaluation criteria should be created up front both in terms of the business results
-expected and the accuracy and confidence expected from the model.
+expected and the accuracy and confidence expected from the model.Some of the
+criteria that might be used include:
+* • Value of the model in terms of the business.
+* • Does the model discover/predict something that is new and useful?
+* • Is the model reliable across a wide range of data?
+* • Can a “lift” or “gain” graph be constructed to show how well the model is predicting?
+* • Check if the model’s predictions on unknown data are as good as the predictions on the data that were used to train or build the model.
 The model should be routinely checked over time and quality parameters recorded.
 When the model quality starts to decay, it is time for the next step of recalibrating
 the model and rechecking its assumptions.
@@ -820,7 +838,8 @@ the overall approach is even still valid. No model lasts forever.
 
 ## 4. Support training activities
 
-the training should ensure that the
+One of the keys to a successful analytics project or engagement is appropriate
+training for the users of the model and its results. the training should ensure that the
 users understand the business use of the analytics model and how to interpret the
 results. As the analyst, you must also ensure that the users do not conclude more
 from the results than the model is capable of producing.
@@ -841,14 +860,37 @@ client engagement: he or she is (almost) an analyst in the mode of a psychiatric
 worker. Question, question, question until it is clear what the problem is and how
 a solution can be attempted.
 
+The analytics professional is
+sometimes in the position of reshaping viewpoints. As previously noted, when the
+sales of an item decrease and the client says we want to optimize the price, they
+may not be amenable to hearing that regardless of price, the item is not valued, or
+that their marketing has targeted a customer base unlikely to purchase, or any of
+the many other reasons analytics might uncover.
+
+Read Daniel
+Pink "To Sell is Human, we’re all salesmen to some degree.
+
 * • Understanding the background of the client/employer regarding its organization and specific industry focus.
 
 Where does the client (for purposes of
 brevity we will refer to the client/employer as the client) work within the organization?
+Knowing that gives the analyst information. For example, if the client is in the IT
+department, he or she will likely want a solution that uses the IT infrastructure to
+its full capacity. If the client is in the profit and loss department, he or she will want
+a solution that maximizes profit and minimizes loss.
+
 
 * • Ability to explain the findings of the analytics process in sufficient detail to ensure clear understanding by the client/employer.
 
-It is the job of the analytics professional to ensure that his or her
+The analytics professional is the person at the heart of the analytics process.
+That person has an understanding of the entire process from beginning to lifecycle
+maintenance. He or she may be engaged to work with a client who is not
+versed in the process but has heard that analytics is a wonderful tool to promote
+one’s business. It is the job of the analytics professional to ensure that his or her
 questions and comments are seen as necessary to the process, not as intrusive and
 time wasting.
+
+He or she must
+be able to move from very technical fields with associated jargon and acronyms to a less technical field where there is little or no familiarity with specific terminology
+related to the analytics process.
 
