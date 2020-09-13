@@ -711,8 +711,12 @@ interface) like schema will help with that integration.
 
 # Deployment (7%–11%)
 
-An analytical
-model must be deployed to be useful to the organization. Deploying the model
+Deployment is a critical step to make the analytics actionable. Proper preparation
+will allow for a smooth deployment that ensures the success of the analytics
+efforts. Further information is available from Chapman et al. in the CRISP-DM
+methodology.
+
+Deploying the model
 involves interacting with the business users who will use the model directly or the
 results of the model (e.g., if the model was the basis of a study report). An effective deployment requires careful planning so that all staff involved know
 their roles in the deployment, and are trained so they appropriately use and
@@ -720,7 +724,7 @@ interpret the results.
 
 Six
 Sigma’s define, measure, analyze, improve, control (DMAIC) methodology includes
-some of the same concepts, especially in the sections on proposed solution,
+some of the same concepts as CRISP-DM, especially in the sections on proposed solution,
 piloted solution, and sustained solution. CRISP-DM (cross-industry standard process for data mining) has below deployment stage
 
 ## 1. Perform business validation of the model
@@ -736,8 +740,7 @@ questions that stakeholders have, not just telling them all about how your model
 the best thing since sliced bread. It is also important to communicate the sensitivity
 of the model to key assumptions and conditions.
 
-## 1. Deliver report with findings; or Objective 
-## 1. Create model, usability, and system requirements for production
+## 2. Deliver report with findings; or Objective and 3. Create model, usability, and system requirements for production
 
 The
 main thing is that the report needs to have a clear message. Either recommend a
@@ -755,8 +758,8 @@ findings whenever possible. Well-constructed graphics can simplify results and
 uncover patterns that are easily missed in tables. Always consider good graphical
 practice.
 
-1. Deliver production model/system*
-## 1. Support deployment
+4. Deliver production model/system*
+## 5. Support deployment
 
 Two key items to consider as a model becomes the basis for an organization taking
 action are:
@@ -770,7 +773,19 @@ They will receive inputs from the business process, analyze the data in real tim
 and produce a result that is fed back into the business process.
 
 Deploying within a business process requires an understanding of both the
-analytics and the business process.
+analytics and the business process. You must identify where in the process the
+analytics will be triggered and what data will need to be passed to the analytics
+and back to the business process. Then determine the actions in the business
+process that should be taken as a result of the analytics.
+
+Periodically survey and interview key stakeholders to see how their day-to-day
+interaction with the model is going and how their results have changed since they
+started using the model. Pay particular attention to functional areas where the
+model is being ignored as irrelevant, as they’ll tell you where key assumptions
+either have been already invalidated or will soon become invalidated and use that
+as a way to strengthen and update the model.
+
+
 
 # Model Life Cycle Management (4%–8%)
 
