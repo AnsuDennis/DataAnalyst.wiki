@@ -627,8 +627,9 @@ with your time and cost constraints.
 
 # Model Building (13%–19%)
 
-Model building is at the heart of any analytical effort; it is the climax of the analytics
-problem framing activities. Good models depend on all previous steps: framing
+The model is the heart of the answer to the business analytics problem. Build it
+carefully, test it thoroughly, calibrate it properly, but be willing to tear it down and
+start over again to get a truthful answer to the business problem. Good models depend on all previous steps: framing
 the business problem; framing the analytics problem; and acquiring, exploring,
 and scrubbing the data.
 
@@ -636,22 +637,91 @@ Effective model building requires identifying the relevant inputs and selecting 
 model that performs best on holdout or testing data.
 
 ## Identify and build effective model structures to help solve the business problem
-## Run and evaluate the models
-## Calibrate models and data*
-## Integrate the models*
+Once a methodology is determined, it still remains to build the model. Sometimes
+this means refining the methodology. Building the models and working the data into an appropriate form require
+collaboration among the analyst, the data owner, and the subject matter expert.
+The subject matter expert should have a clear vision for the types of characteristics
+needed for modeling. Demographics, historical behavior, attitudinal surveys, and
+other characteristics should be identified and carefully selected by someone who
+understands the business problem. This was likely addressed while framing the
+analytics problem statement. The analyst must pay close attention to data quality
+requirements for modeling. For example, in some models, data should be equally
+spaced, missing values should be handled, variance stabilizing transformations
+should be applied, and so on. This is more likely to be addressed at the time of
+model building than during data acquisition. The data owner needs to know how
+to bring the characteristics together, from potentially disparate sources, to create
+the data structure that the analyst requires. Some of this work will be done early in
+the project, but much of the data cleaning necessarily occurs at the time of model
+development, as each modeling type has its own data obstacles.
 
+You have determined the model type(s) and gathered the appropriate data. The
+next step is building and refining the model. Building the model is, for many
+analysts, the most enjoyable part of an analytical project. Although it can require a
+great deal of work to define a simulation model, thinking through the relationships
+and identifying all relevant sources of variability is problem solving at its best.
+
+
+## 2. Run and evaluate the models 
+
+Model performance can be evaluated in a number of ways. A model can perform
+well in describing a phenomenon, predicting a target, or optimizing characteristic
+settings for a system. The same model is not likely to be best for all three purposes.
+As such, it is necessary to select a model based on metrics that align with what the
+model must accomplish.
+selecting a champion follows the same method: honest
+assessment on a holdout sample of data.
+Honest assessment techniques can vary, and might include data splitting, k-fold
+cross validation, leave-one-out cross validation, etc.What is critical in honest
+assessment is that the observations used to fit the model and estimate parameters
+are not the observations that are scored in assessment. The process, conceptually,
+is relatively simple. Honest assessment with data splitting on a binary target is
+described as follows.
+1. Select a large sample of data for modeling. For a binary target, a good practice is to ensure that you have at least 2000 observations in the  smaller of the two target classes.
+1. Use a stratified random sampling without replacement to create two data sets with approximately the same proportion of 0 and 1 target levels. The sample need not be equally sized.
+1. Fit models and estimate parameters using the training data.
+1. Using the assessment statistic you considered previously, score observations in the validation data set. If the model uses stop training, pruning, or model selection with stopping rules, then those selections should always be based on the validation data performance.
+
+
+Selecting the champion model can be as simple as selecting the model with
+the best performance; alternatively, you might select the champion based on a
+combination of model performance and interpretability. Some models, such as
+neural networks, might not be selected (because of their difficulty in interpreting
+the model), but might be used as a benchmark against which other models are
+compared.
+
+Not all models are supervised or have data labeled with predefined classes. Some
+are unsupervised with unknown class labels for the data.
+
+## 3. Calibrate models and data*
+
+Once your champion model is selected, it is time to improve both the model
+and the data approach to refine the model. This may be something as simple
+as recognizing that really you need to take into account time series information
+as well as household transactions per year and reformulating the data structure
+to take that into account. Or you may find that there is a subsegment of your
+population that your model really doesn’t measure well and you need to create a
+subsidiary model for that subsegment.
+
+## 4. Integrate the models*
+
+model integration is needed when you are bringing a new model into an existing model environment.
+Often your model will take outputs from other models, and its output will feed
+inputs. Documenting your inputs and outputs in an API (application programming
+interface) like schema will help with that integration.
 
 # Deployment (7%–11%)
 
 An analytical
 model must be deployed to be useful to the organization. Deploying the model
 involves interacting with the business users who will use the model directly or the
-results of the model (e.g., if the model was the basis of a study report).
+results of the model (e.g., if the model was the basis of a study report). An effective deployment requires careful planning so that all staff involved know
+their roles in the deployment, and are trained so they appropriately use and
+interpret the results.
 
 Six
 Sigma’s define, measure, analyze, improve, control (DMAIC) methodology includes
 some of the same concepts, especially in the sections on proposed solution,
-piloted solution, and sustained solution.
+piloted solution, and sustained solution. CRISP-DM (cross-industry standard process for data mining) has below deployment stage
 
 ## 1. Perform business validation of the model
 
