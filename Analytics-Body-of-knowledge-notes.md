@@ -68,5 +68,19 @@ Steps of Analytics proj
 * * use sentence titles 
 * * % instead of numbers 
 
+<include > 
 
+# The Analytics team
 
+Skills 
+
+Quantitative & technical skills - build statistical models, generate visual analytics, define decision making rules, conduct 'what if' analysis or present business dashboard
+Business knowledge & design skills - 
+data management skills - finding, integrating, cleaning, matching data. SQL 
+Relationship & consulting skills 
+Coaching and staff development skills 
+
+3 core skills 
+Experimental - apply principles of scientific experimentation to their business. 
+Numerate - adept in interpretation & use of numeric data 
+Data literate - adept at finding, manipulating, managing and interpreting data  
