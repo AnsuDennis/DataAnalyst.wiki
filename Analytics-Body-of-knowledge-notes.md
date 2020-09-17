@@ -1,2 +1,54 @@
 Analytics  = general term to represent quantitative approach to organizational decision making
 
+3 categories 
+* descriptive
+* predictive 
+* prescriptive 
+
+Analytics process = continuous cycle 
+
+data > analysis > insights > decision 
+
+2 fundamentally diff approaches to analytics 
+* data centric - starts with data. Leverage large amounts of data. Let the data "speak freely" by identifying patterns and revealing implicit(hidden) factor relationships. methodologies employed in this arena(ML,AI and data mining and classification) increase effectiveness with vol of data available. Ex : image classification, speech recognition, autonomous vehicle scene recognition.   
+* decision centric - begins with understanding of the decision that needs to b made and what insights would lead to better expected outcomes. Leverage SME & domain knowledge to model explicit variable relationships. Good if we have custom collection of curated data sets. so this approach starts with problem and works backwards. Ex. supply chain optimization, scenario planning, new business model development
+
+its better to combine both the approaches 
+
+Organizations move from descriptive to predictive to prescriptive analytics 
+
+* descriptive(reporting, visualization, data modelling) 
+* * reveal & summarize facts abt wht happened in past (or at present) 
+* * raw data recorded > cleaned > retrieved > normalized so that entities & relationships can b meaningfully understood 
+* * heart of BI 
+
+* predictive (statistical and simulation forecasting, data mining and pattern recognition)
+* * - forecast future by relationships amg data inputs and outcomes
+* * - need more sophisticated modeling approaches for forecast to make sense 
+* * - starting point is data mining to identify meaningful relationships and patterns ex. clustering analysis used to segment cust population 
+* * - requires model. Naive model assumes future behaves like past. Next simplest model is trend extrapolation which used past treads to predict future. More sophisticated model include other explanatory variables in addition to time liek for sales include interest rates, unemployment rate & inflation.      
+- classical regression models can fail if several i/p variables r closely correlated (issue known as multi col-linearity)
+
+ 
+* prescriptive (optimization, system dynamics) 
+
+Over-fitting - When fitting regression model s/w packages report "R-squared" metric which is measure of how closely model matches data. Analyst often construct many model and select the model with highest "R-squared". this chasing of "R-squared" can lead to over-fitting models which have poor performance when predicting future. So we should divide data to training and test and use only training sample to fit model and test sample to access and compare models after they r fitted. 
+
+**Simulation models** - based on understanding of how some entities behave in isolation and how their interactions lead to consequences under diff scenarios. used to evaluate "what-if" scenarios which is not possible with basic forecasting models. Classified to 3 based on what interacts & how interaction occurs 
+* discrete event simulation - models s/m using central global mechanism within which entities interact according to centrally specified rules at discrete pts in time(event). Interactions r defined by standardized structures such as queues. eg call center, discrete manufacturing operations analysis 
+* agent based simulation- 
+* system dynamics  
+
+Data model - 
+
+Potential sources of data 
+* transaction data 
+* customer data 
+* sensor data - data collected via elec or mech instruments 
+* public data - open source data ex census 
+* unstructured 
+* curated data - data collected for specific purpose with downstream analysis in mind like customer survey, market research exp 
+ 
+
+
+
