@@ -57,5 +57,10 @@ Analytics proj works if u have
 * SMEs who understand prob domain
 * leadership sponsors in business
 
+Steps of Analytics proj 
+* framing document - statement of prob 2 solve, scope, o/p 2 b delivered, high level desc of i/p data and analytical framework that will b helpful
+* invent & pilot - teams gets sample data, tries variety of methods to analyse it, discuss results of each & settle for feasible approach  based on result, and time & resource constraints
+* productionization -  Deliver as a product. Analysts will have to support till clients r ready to take over  
+* Deploy to client - train users to load data, run model, present & interpret results without help form analytics who built the s/m  
 
 
