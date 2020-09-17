@@ -23,21 +23,24 @@ Organizations move from descriptive to predictive to prescriptive analytics
 * * heart of BI 
 
 * predictive (statistical and simulation forecasting, data mining and pattern recognition)
-* * - forecast future by relationships amg data inputs and outcomes
-* * - need more sophisticated modeling approaches for forecast to make sense 
-* * - starting point is data mining to identify meaningful relationships and patterns ex. clustering analysis used to segment cust population 
-* * - requires model. Naive model assumes future behaves like past. Next simplest model is trend extrapolation which used past treads to predict future. More sophisticated model include other explanatory variables in addition to time liek for sales include interest rates, unemployment rate & inflation.      
-- classical regression models can fail if several i/p variables r closely correlated (issue known as multi col-linearity)
-
+* *  forecast future by relationships amg data inputs and outcomes
+* *  need more sophisticated modeling approaches for forecast to make sense 
+* *  starting point is data mining to identify meaningful relationships and patterns ex. clustering analysis used to segment cust population 
+* *  requires model. Naive model assumes future behaves like past. Next simplest model is trend extrapolation which used past treads to predict future. More sophisticated model include other explanatory variables in addition to time liek for sales include interest rates, unemployment rate & inflation.      
+* * classical regression models can fail if several i/p variables r closely correlated (issue known as multi col-linearity)
  
 * prescriptive (optimization, system dynamics) 
+* * After predicting future make actionable recommendations abt wht the decision maker should do to achieve particular objective( such as to max profit) 
+* * automating the process of generating actionable recommendations require higher std for defining causal relationships  
+* * typically requires combination of simulation and optimization 
 
-Over-fitting - When fitting regression model s/w packages report "R-squared" metric which is measure of how closely model matches data. Analyst often construct many model and select the model with highest "R-squared". this chasing of "R-squared" can lead to over-fitting models which have poor performance when predicting future. So we should divide data to training and test and use only training sample to fit model and test sample to access and compare models after they r fitted. 
 
-**Simulation models** - based on understanding of how some entities behave in isolation and how their interactions lead to consequences under diff scenarios. used to evaluate "what-if" scenarios which is not possible with basic forecasting models. Classified to 3 based on what interacts & how interaction occurs 
+**Over-fitting** - When fitting regression model s/w packages report "R-squared" metric which is measure of how closely model matches data. Analyst often construct many model and select the model with highest "R-squared". this chasing of "R-squared" can lead to over-fitting models which have poor performance when predicting future. So we should divide data to training and test and use only training sample to fit model and test sample to access and compare models after they r fitted. 
+
+**Simulation models** - based on understanding of how some entities behave in isolation and how their interactions lead to consequences under diff scenarios. used to evaluate "what-if" scenarios which is not possible with basic forecasting models.requires effort to calibrate to observed history. Classified to 3 based on what interacts & how interaction occurs 
 * discrete event simulation - models s/m using central global mechanism within which entities interact according to centrally specified rules at discrete pts in time(event). Interactions r defined by standardized structures such as queues. eg call center, discrete manufacturing operations analysis 
-* agent based simulation- 
-* system dynamics  
+* agent based simulation- models s/m using autonomous agents (individuals or groups) each with rules of their own for behavior. interactions determined by domain specific rules potentially based on state of agents involved & overall state of system.  overall  system behavior emerges from interaction of agents eg: flight simulation for flock of birds 
+* system dynamics - models s/m using stocks and flows. Interactions r defined by feedback loops and control policies. used for agent based simulation and aims to reduce computational and cognitive burden through aggregation. ex : bass diffusion model of the impact of advertising    
 
 Data model - 
 
@@ -49,6 +52,10 @@ Potential sources of data
 * unstructured 
 * curated data - data collected for specific purpose with downstream analysis in mind like customer survey, market research exp 
  
+Analytics proj works if u have 
+* quantitative analytics professionals - well versed with data & appropriate analytic techniques
+* SMEs who understand prob domain
+* leadership sponsors in business
 
 
 
