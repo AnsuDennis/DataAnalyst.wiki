@@ -124,17 +124,26 @@ General steps of ~ r
 
 ### Data Mining Heritage 
 1. CRISP - DM
-1.Business understanding - domain understanding + prob definition step. stating background, defining the business obj, defining data mining goals & defining success criteria also traditional proj planning r included   
-2. Data Understanding - step 2 judge wht data is available by specifically identifying and describing it and assessing its quality or utility for the proj goals. 
-3. Data preparation - analyst decide which data 2 use and y. also include data cleansing, reformatting & creating derivative data
+Iterative process
+* 1.Business understanding - domain understanding + prob definition step. stating background, defining the business obj, defining data mining goals & defining success criteria also traditional proj planning r included   
+* 2. Data Understanding - step 2 judge wht data is available by specifically identifying and describing it and assessing its quality or utility for the proj goals. 
+* 3. Data preparation - analyst decide which data 2 use and y. also include data cleansing, reformatting & creating derivative data
+* 4.Modeling - in data mining and knowledge discovery models r generally built from data. other steps include articulating the assumtions, assessing the model & fitting parameters. 
+* 5. Evaluation - equi to proj verification & validation. 
+* 6. Deployment - equi to proj deployment
  
-
 ### Software Engineering Heritage 
 1. Waterfall Method 
-2. RAD Method 
-3. Incremental Method 
-4. Spiral Method 
-5. Agile Method 
+* 1. Requirements - 
+* 2. Design - translate requirements to tech plan 
+* 3. Implementation 
+* 4. Verification - testing 
+* 5. Maintenance - support  
+
+2. RAD Method - Rapid application development comprised of data modeling, process modeling, application generation, testing & turnover
+3. Incremental Method - analysis,design,cost, test, etc.;analysis,design,cost, test, etc.;analysis,design,cost, test, etc.
+4. Spiral Method - customer comm, planning, risk analysis, engineering, construction & release, evaluation 
+5. Agile Method - very much like incremental method in that it focus on fast progress with iterative steps
 
 ## Micro-methodology : 
 
