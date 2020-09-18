@@ -124,6 +124,10 @@ General steps of ~ r
 
 ### Data Mining Heritage 
 1. CRISP - DM
+1.Business understanding - domain understanding + prob definition step. stating background, defining the business obj, defining data mining goals & defining success criteria also traditional proj planning r included   
+2. Data Understanding - step 2 judge wht data is available by specifically identifying and describing it and assessing its quality or utility for the proj goals. 
+3. Data preparation - analyst decide which data 2 use and y. also include data cleansing, reformatting & creating derivative data
+ 
 
 ### Software Engineering Heritage 
 1. Waterfall Method 
@@ -169,3 +173,5 @@ Collection of approaches used to apply specific techniques to solve very specifi
 
 
 Treatment mean is the ave of obs from an exp with a set of common i/p. Fixed indepenent variable values r treatment
+
+Data cleansing - act of finding and fixing or removing strange or inaccurate data and in some cases adding, enhancing or modifying data to fix incomplete forms. 
