@@ -147,20 +147,25 @@ Iterative process
 
 ## Micro-methodology : 
 
-Collection of approaches used to apply specific techniques to solve very specific aspects of problem.
+Collection of approaches used to apply specific techniques to solve very specific aspects of problem. 2facotrs r significant in how u proceed to solution 
+* modeling approach 
+* manner in which data are leveraged with respect to model building as well as analysis prior to modeling and using the model
 
 ### Exploration, Discovery and Understanding methods 
+determne relevant underlying statstical model. Techniques related to descriptive statistical model r core of micro sol metho as 'solving' prob related to an exploration & discovery process involves trying to answer investigational question. formed by wealth & rigor of statistical analysis, it provides tools that r specifically aimed at drawing conclusions in a systematic & fact based way and in getting most out of the data while taking into consideration some of inherent uncertainty of conclusions. 
+
 1. Basic statistics
-2. Experimental Design 
-3. Sampling and Estimation
+2. Experimental Design - rely on obs that need to b carefully planned  
+3. Sampling and Estimation- collect data with g8 effort 
 4. Hypothesis testing
 5. Linear regression
-6. ANOVA
-7. MANOVA
+6. ANOVA (Analysis of variance) - quintessential approach for understanding data by virtue of how they help analyst organise and explain source of variance and error.
+7. MANOVA (Multi-variant Analysis of variance) - extends ANOVA by considering presence of multiple dependent variables at once  
+
 ### Data Independent Methods 
 1. Probability
 2. Stochastic methods 
-3. Queueng
+3. Queueing
 4. Monte Carlo Simulation
 5. Discrete Event Simulation
 6. Linear Programming
@@ -171,6 +176,7 @@ Collection of approaches used to apply specific techniques to solve very specifi
 11. Combinatorial Optimization
 12. Networks 
 13. Decision Analysis
+
 ### Data Dependent Methods 
 1. General Linear Models 
 2. Factor Analysis
