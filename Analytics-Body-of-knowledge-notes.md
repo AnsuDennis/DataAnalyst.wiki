@@ -93,11 +93,24 @@ Methodology is approach - can be microlevel or macrolevel
 
 ## Macro-methodology : 
 
-Comprised of general steps for an analytics project at a high-level proj pah and structure. Practitioners can use it as aid to proj planning & activity estimation. within the stes specific micro metho may b identified and planned.  
+Comprised of general steps for an analytics project at a high-level proj path and structure. Practitioners can use it as aid to proj planning & activity estimation. within the steps specific micro metho may b identified and planned.  
 
 ### Research Heritage
+
+While these may not eliminate prob of false discovery, they can increase the chances of a study being replicated which in turn seem to reduce the prob of false findings. 
+ 
 1. Scientific method 
+
+Solid choice for research-and-discovery-learning analytics proj as well as any engagement that is data exploratory in nature. 
+General steps of ~ r
+* Form the research questions 
+* State one or more hypotheses - stating actual statistics that will b estimated & tested.  
+* Examine and refine the research question & hypotheses - investigation team 2 tune up the o/p of the above 2 steps 
+* Investigate, collect data, and test the hypotheses - actual step of performing exp, collecting & recording obs, and actually testing.  (preparing final data, modeling & obs results)
+* Perform analysis and conclude the general result - actual application of the tech to the data & the drawing of general conclusions 
+
 2. IMRAD 
+Introduction, Methods, Results and Discussion
 
 ### OR/MS Heritage 
 1. OR/MS Project Methodology
@@ -146,3 +159,6 @@ Collection of approaches used to apply specific techniques to solve very specifi
 5. Graph based Methods
 6. Time Series
 7. Neural Networks 
+
+
+Treatment mean is the ave of obs from an exp with a set of common i/p. Fixed indepenent variable values r treatment
