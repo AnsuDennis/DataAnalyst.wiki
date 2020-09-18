@@ -84,3 +84,63 @@ Coaching and staff development skills
 Experimental - apply principles of scientific experimentation to their business. 
 Numerate - adept in interpretation & use of numeric data 
 Data literate - adept at finding, manipulating, managing and interpreting data  
+
+
+# Solution Methodologies 
+
+problem - situation in need of repair, improvement or replacement. solution is correct answer to the problem   
+Methodology is approach - can be microlevel or macrolevel 
+
+## Macro-methodology : 
+
+### Research Heritage
+1. Scientific method 
+2. IMRAD 
+
+### OR/MS Heritage 
+1. OR/MS Project Methodology
+
+### Data Mining Heritage 
+1. CRISP - DM
+
+### Software Engineering Heritage 
+1. Waterfall Method 
+2. RAD Method 
+3. Incremental Method 
+4. Spiral Method 
+5. Agile Method 
+
+## Micro-methodology : 
+
+Collection of approaches used to apply specific techniques to solve very specific aspects of problem.
+
+### Exploration, Discovery and Understanding methods 
+1. Basic statistics
+2. Experimental Design 
+3. Sampling and Estimation
+4. Hypothesis testing
+5. Linear regression
+6. ANOVA
+7. MANOVA
+### Data Independent Methods 
+1. Probability
+2. Stochastic methods 
+3. Queueng
+4. Monte Carlo Simulation
+5. Discrete Event Simulation
+6. Linear Programming
+7. Non-Linear Programming 
+8. Integer Programming 
+9. Mixed Integer Programming (MIP)
+10. Discrete Optimization
+11. Combinatorial Optimization
+12. Networks 
+13. Decision Analysis
+### Data Dependent Methods 
+1. General Linear Models 
+2. Factor Analysis
+3. Clustering
+4. Classification
+5. Graph based Methods
+6. Time Series
+7. Neural Networks 
