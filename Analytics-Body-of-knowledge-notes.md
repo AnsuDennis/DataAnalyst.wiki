@@ -93,6 +93,8 @@ Methodology is approach - can be microlevel or macrolevel
 
 ## Macro-methodology : 
 
+Comprised of general steps for an analytics project at a high-level proj pah and structure. Practitioners can use it as aid to proj planning & activity estimation. within the stes specific micro metho may b identified and planned.  
+
 ### Research Heritage
 1. Scientific method 
 2. IMRAD 
