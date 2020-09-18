@@ -101,19 +101,26 @@ While these may not eliminate prob of false discovery, they can increase the cha
  
 1. Scientific method 
 
-Solid choice for research-and-discovery-learning analytics proj as well as any engagement that is data exploratory in nature. 
+Solid choice for research-and-discovery-learning analytics proj as well as any engagement that is data exploratory in nature. Oldest, most established, mother of all exploratory methodologies.
+
 General steps of ~ r
-* Form the research questions 
-* State one or more hypotheses - stating actual statistics that will b estimated & tested.  
-* Examine and refine the research question & hypotheses - investigation team 2 tune up the o/p of the above 2 steps 
-* Investigate, collect data, and test the hypotheses - actual step of performing exp, collecting & recording obs, and actually testing.  (preparing final data, modeling & obs results)
-* Perform analysis and conclude the general result - actual application of the tech to the data & the drawing of general conclusions 
+* 1.Form the research questions 
+* 2.State one or more hypotheses - stating actual statistics that will b estimated & tested.  
+* 3.Examine and refine the research question & hypotheses - investigation team 2 tune up the o/p of the above 2 steps 
+* 4.Investigate, collect data, and test the hypotheses - actual step of performing exp, collecting & recording obs, and actually testing.  (preparing final data, modeling & obs results)
+* 5.Perform analysis and conclude the general result - actual application of the tech to the data & the drawing of general conclusions 
 
 2. IMRAD 
 Introduction, Methods, Results and Discussion
 
 ### OR/MS Heritage 
 1. OR/MS Project Methodology
+General steps of ~ r
+* 1.Define the problem and collect data 
+* 2.Build a model
+* 3.Find and develop a solution
+* 4.Test(Verify) & Validate
+* 5.Disseminate, use or deploy 
 
 ### Data Mining Heritage 
 1. CRISP - DM
