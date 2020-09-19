@@ -163,6 +163,9 @@ determne relevant underlying statstical model. Techniques related to descriptive
 7. MANOVA (Multi-variant Analysis of variance) - extends ANOVA by considering presence of multiple dependent variables at once  
 
 ### Data Independent Methods 
+
+Prob statement that characterize this group r one of two forms - experimentatl (wht if analysis) or prescriptive(wht should i do to optimize) 
+
 1. Probability
 2. Stochastic methods 
 3. Queueing
