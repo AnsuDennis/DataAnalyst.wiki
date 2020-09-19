@@ -164,11 +164,11 @@ determne relevant underlying statstical model. Techniques related to descriptive
 
 ### Data Independent Methods 
 
-Prob statement that characterize this group r one of two forms - experimentatl (wht if analysis) or prescriptive(wht should i do to optimize) 
-
-1. Probability
-2. Stochastic methods 
-3. Queueing
+Prob statement that characterize this group r one of two forms - experimental (wht if analysis) or prescriptive(wht should i do to optimize) 
+for these methods data serve the purpose of creating parameters for the model.  
+1. Probability - should use basic ~ techniques following the choice of models that yield descriptions abt the inherent uncertainty of events in s/m. 
+2. Stochastic methods - used when there is dynamic aspect of s/m being studies. 
+3. Queueing - s/m where waiting in line may occur when there is contention for one or more lmted resources.
 4. Monte Carlo Simulation
 5. Discrete Event Simulation
 6. Linear Programming
