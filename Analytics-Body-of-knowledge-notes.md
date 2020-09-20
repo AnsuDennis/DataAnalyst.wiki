@@ -171,12 +171,15 @@ for these methods data serve the purpose of creating parameters for the model.
 3. Queueing - s/m where waiting in line may occur when there is contention for one or more lmted resources.
 4. Monte Carlo Simulation - forms basis for acceptance - rejection method of random variate generation & for estimating performance metrics of a s/m when time advance is not sophisticated. 
 5. Discrete Event Simulation - extends the monte carlo techniques by considering advance of time in more sophistical fashion, i.e time flow mechanism & an event calendar that keeps track of discrete events 2 b processed. 
-6. Linear Programming
-7. Non-Linear Programming 
-8. Integer Programming 
-9. Mixed Integer Programming (MIP)
-10. Discrete Optimization
-11. Combinatorial Optimization
+6. Mathematical programming and optimization
+-form prescriptive category
+- starts from decision 2 b made. feasibility is determined by set of mathe equations or inequalities
+a. Linear Programming
+b. Non-Linear Programming 
+c. Integer Programming 
+d. Mixed Integer Programming (MIP)
+e. Discrete Optimization
+f. Combinatorial Optimization
 12. Networks 
 13. Decision Analysis
 
