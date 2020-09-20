@@ -169,8 +169,8 @@ for these methods data serve the purpose of creating parameters for the model.
 1. Probability - should use basic ~ techniques following the choice of models that yield descriptions abt the inherent uncertainty of events in s/m. 
 2. Stochastic methods - used when there is dynamic aspect of s/m being studies. 
 3. Queueing - s/m where waiting in line may occur when there is contention for one or more lmted resources.
-4. Monte Carlo Simulation
-5. Discrete Event Simulation
+4. Monte Carlo Simulation - forms basis for acceptance - rejection method of random variate generation & for estimating performance metrics of a s/m when time advance is not sophisticated. 
+5. Discrete Event Simulation - extends the monte carlo techniques by considering advance of time in more sophistical fashion, i.e time flow mechanism & an event calendar that keeps track of discrete events 2 b processed. 
 6. Linear Programming
 7. Non-Linear Programming 
 8. Integer Programming 
