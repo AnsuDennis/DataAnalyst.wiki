@@ -196,3 +196,7 @@ f. Combinatorial Optimization
 Treatment mean is the ave of obs from an exp with a set of common i/p. Fixed indepenent variable values r treatment
 
 Data cleansing - act of finding and fixing or removing strange or inaccurate data and in some cases adding, enhancing or modifying data to fix incomplete forms. 
+
+# Data Modeling
+
+A model is a abstraction that emphasizes certain aspects of reality to assess or understand the behavior of a system under study.   
