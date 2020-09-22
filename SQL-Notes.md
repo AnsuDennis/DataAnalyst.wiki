@@ -1,3 +1,34 @@
+SQL
+
+SQL stands for Structured Query Language. It is a language used to interact with the database, i.e to create a database, to create a table in the database, to retrieve data or update a table in the database etc. SQL is an ANSI(American National Standards Institute) standard. Using SQL, we can do many things, for example – we can execute queries, we can insert records in a table, we can update records, we can create a database, we can create a table, we can delete a table etc.
+
+Data manipulation language(DML)
+
+Data manipulation Language or DML is used to access or manipulate data in the database. It allows us to perform below listed functions:
+* Insert data or rows in database
+* Delete data from database
+* Retrieve or fetch data
+* Update data in database.
+
+Data definition language(DDL)
+
+Data definition language or DDL allows to execute queries like CREATE, DROP and ALTER. That is, those queries which define the data.
+
+Difference between primary key and unique constraints?
+
+Primary key cannot have NULL value, the unique constraints can have NULL values. There is only one primary key in a table, but there can be multiple unique constrains. The primary key creates the cluster index automatically but the Unique key does not.
+
+Views in SQL are kind of virtual tables. A view also has rows and columns as they are in a real table in the database. We can create a view by selecting fields from one or more tables present in the database. A View can either have all the rows of a table or specific rows based on certain condition.
+The CREATE VIEW statement of SQL is used for creating Views.
+Basic Syntax:
+CREATE VIEW view_name AS
+SELECT column1, column2.....
+FROM table_name
+WHERE condition;
+
+view_name: Name for the View
+table_name: Name of the table
+condition: Condition to select rows
 # Joins
 
 Several types of SQL Joins -
@@ -44,3 +75,4 @@ For databases, there are four types of data integrity.
 * Referential Integrity:Foreign keys in a database is a second table that can refer to a primary key table within the database. Foreign keys relate data that could be shared or null.For instance, employees could share the same role or work in the same department.
 * Domain Integrity: All categories and values in a database are set, including nulls (e.g., N/A). The domain integrity of a database refers to the common ways to input and read this data. For instance, if a database uses monetary values to include dollars and cents, three decimal places will not be allowed.
 * User-Defined Integrity:There are sets of data, created by users, outside of entity, referential and domain integrity. If an employer creates a column to input corrective action of employees, this data would be classified as “user-defined.”
+
