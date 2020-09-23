@@ -14,6 +14,9 @@ Data definition language(DDL)
 
 Data definition language or DDL allows to execute queries like CREATE, DROP and ALTER. That is, those queries which define the data.
 
+Data Control Language (DCL) 
+allows to control access to db. eg : grant, revoke 
+
 Difference between primary key and unique constraints?
 
 Primary key cannot have NULL value, the unique constraints can have NULL values. There is only one primary key in a table, but there can be multiple unique constrains. The primary key creates the cluster index automatically but the Unique key does not.
@@ -68,7 +71,7 @@ Semi Join queries are generally executed in the form of subqueries where rows ar
 
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SQL/semi%26antiJoin.JPG)
 
-Index
+# Index
 
 Indexing is a way to optimize the performance of a database by minimizing the number of disk accesses required when a query is processed. It is a data structure technique which is used to quickly locate and access the data in a database.
 
@@ -91,8 +94,9 @@ There are primarily three methods of indexing:
 * Clustered Indexing
 * Non-Clustered or Secondary Indexing
 * Multilevel Indexing
+
 **Clustered Indexing**
-When more than two records are stored in the same file these types of storing known as cluster indexing.
+When more than two records are stored in the same file these types of storing known as cluster indexing.Only one clustered index per table while table can have more non clustered index.
 Primary Indexing:
 This is a type of Clustered Indexing wherein the data is sorted according to the search key and the primary key of the database table is used to create the index. It is a default format of indexing where it induces sequential file organization. As primary keys are unique and are stored in a sorted manner, the performance of the searching operation is quite efficient.
 
@@ -102,7 +106,38 @@ A non clustered index just tells us where the data lies, i.e. it gives us a list
 **Multilevel Indexing**
 With the growth of the size of the database, indices also grow. As the index is stored in the main memory, a single-level index might become too large a size to store with multiple disk accesses. The multilevel indexing segregates the main block into various smaller blocks so that the same can stored in a single block. The outer blocks are divided into inner blocks which in turn are pointed to the data blocks. This can be easily stored in the main memory with fewer overheads.
 
-# Database Normalization
+
+Trigger 
+
+special stored procedure executed auto in place or after data modifications. allows t2 execute a batch of code when an insert, update or any other query is executed against specific table 
+
+Aggregate & scalar func
+
+agrregate fn r to calculate maths and return single value. calc done on columns in table eg : sum, count 
+retruns single value based on input value . eg : ucase(), lcase() 
+
+Collation 
+
+collation is defined as set of rules which determine how data can b sorted as well as compared. Diff types of collation sensitivity 
+* case sensitivity 
+* kana sensitivity 
+* width sensitivity
+* accent 
+
+
+STUFF() can be used to stuff a string into another string. It inserts the string at a given position, and deletes the number of characters specified from the original string.
+REPLACE() replaces all the specified characters with new characters.
+SUBSTRING returns the part of the string from a given string_expression.
+
+DECLARE @str VARCHAR(35) = 'ABCDEFGH'    
+SELECT @str, STUFF(@str,4,5,'_STUFF')  --> Stuff is not in Oracle 
+
+DECLARE @str VARCHAR(35) = 'ABCDEFGH'    
+SELECT @str, REPLACE(@str,'DEFGH','_REPLACE')  
+
+DECLARE @str VARCHAR(35) = 'ABCDEFGH'    
+SELECT @str, SUBSTRING(@str,1,3)  
+Database Normalization
 
 Database normalization is the process of organizing the attributes of the database to reduce or eliminate data redundancy (having the same data but at different places) .
 Problems because of data redundancy
