@@ -18,20 +18,39 @@ Difference between primary key and unique constraints?
 
 Primary key cannot have NULL value, the unique constraints can have NULL values. There is only one primary key in a table, but there can be multiple unique constrains. The primary key creates the cluster index automatically but the Unique key does not.
 
+Views 
+
 Views in SQL are kind of virtual tables. A view also has rows and columns as they are in a real table in the database. We can create a view by selecting fields from one or more tables present in the database. A View can either have all the rows of a table or specific rows based on certain condition.
 The CREATE VIEW statement of SQL is used for creating Views.
-Basic Syntax:
+
+**Basic Syntax:**
 CREATE VIEW view_name AS
 SELECT column1, column2.....
 FROM table_name
 WHERE condition;
+* view_name: Name for the View
+* table_name: Name of the table
+* condition: Condition to select rows
 
-view_name: Name for the View
-table_name: Name of the table
-condition: Condition to select rows
+
+foreign key
+
+A Foreign key is a field which can uniquely identify each row in another table. And this constraint is used to specify a field as Foreign key. That is, this field points to primary key of another table. This usually creates a kind of link between the two tables.
+
+Syntax:
+
+CREATE TABLE Orders
+(
+O_ID int NOT NULL,
+ORDER_NO int NOT NULL,
+C_ID int,
+PRIMARY KEY (O_ID),
+FOREIGN KEY (C_ID) REFERENCES Customers(C_ID)
+)
+
 # Joins
 
-Several types of SQL Joins -
+An SQL Join statement is used to combine data or rows from two or more tables based on a common field between them. Different types of Joins are:
 
 1. INNER JOIN
 * Self-join
@@ -48,6 +67,40 @@ CROSS JOIN is essentially the cartesian product between two elements expressed u
 Semi Join queries are generally executed in the form of subqueries where rows are picked up from the first table with respect to a condition (or a set of conditions) that is matched in the second table. Anti Join queries are the exact opposite. In Anti Join, rows are picked up from the first table with respect to a condition (or a set of conditions) that is not matched in the second table.
 
 ![](https://github.com/AnsuDennis/DataAnalyst/blob/master/images/SQL/semi%26antiJoin.JPG)
+
+Index
+
+Indexing is a way to optimize the performance of a database by minimizing the number of disk accesses required when a query is processed. It is a data structure technique which is used to quickly locate and access the data in a database.
+
+Indexes are created using a few database columns.
+
+The first column is the Search key that contains a copy of the primary key or candidate key of the table. These values are stored in sorted order so that the corresponding data can be accessed quickly.
+Note: The data may or may not be stored in sorted order.
+The second column is the Data Reference or Pointer which contains a set of pointers holding the address of the disk block where that particular key value can be found.
+
+The indexing has various attributes:
+
+* Access Types: This refers to the type of access such as value based search, range access, etc.
+* Access Time: It refers to the time needed to find particular data element or set of elements.
+* Insertion Time: It refers to the time taken to find the appropriate space and insert a new data.
+* Deletion Time: Time taken to find an item and delete it as well as update the index structure.
+* Space Overhead: It refers to the additional space required by the index.
+
+There are primarily three methods of indexing:
+
+* Clustered Indexing
+* Non-Clustered or Secondary Indexing
+* Multilevel Indexing
+**Clustered Indexing**
+When more than two records are stored in the same file these types of storing known as cluster indexing.
+Primary Indexing:
+This is a type of Clustered Indexing wherein the data is sorted according to the search key and the primary key of the database table is used to create the index. It is a default format of indexing where it induces sequential file organization. As primary keys are unique and are stored in a sorted manner, the performance of the searching operation is quite efficient.
+
+**Non-clustered or Secondary Indexing**
+A non clustered index just tells us where the data lies, i.e. it gives us a list of virtual pointers or references to the location where the data is actually stored. Data is not physically stored in the order of the index. Instead, data is present in leaf nodes. For eg. the contents page of a book.
+
+**Multilevel Indexing**
+With the growth of the size of the database, indices also grow. As the index is stored in the main memory, a single-level index might become too large a size to store with multiple disk accesses. The multilevel indexing segregates the main block into various smaller blocks so that the same can stored in a single block. The outer blocks are divided into inner blocks which in turn are pointed to the data blocks. This can be easily stored in the main memory with fewer overheads.
 
 # Database Normalization
 
