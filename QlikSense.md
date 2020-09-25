@@ -26,4 +26,4 @@ to explore data - u can open datamart by searching like in wiki or by using url 
 
 v have guide to how to use key datamart and scripts 
 
- 
+ check key for kpi details 
